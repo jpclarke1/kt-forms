@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE patients SET lastName = CONCAT(lastName, ' TEST') WHERE lastName NOT LIKE '%TEST%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute UPDATE patients SET lastName = CONCAT(lastName, ' TEST') WHERE lastName NOT LIKE '%TEST%';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 110
+}

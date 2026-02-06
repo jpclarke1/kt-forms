@@ -1,0 +1,18 @@
+{
+  "query": "SELECT dcs.sessionId, dcs.documentId, dcs.status, dcs.filledFields, dcs.totalFields, pfs.status as sessionStatus\nFROM document_completion_status dcs\nJOIN patient_form_sessions pfs ON dcs.sessionId = pfs.id\nWHERE pfs.status = 'completed'\nORDER BY dcs.sessionId DESC\nLIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT dcs.sessionId, dcs.documentId, dcs.status, dcs.filledFields, dcs.totalFields, pfs.status as sessionStatus\nFROM document_completion_status dcs\nJOIN patient_form_sessions pfs ON dcs.sessionId = pfs.id\nWHERE pfs.status = 'completed'\nORDER BY dcs.sessionId DESC\nLIMIT 20;",
+  "rows": [
+    {
+      "sessionId": "180002",
+      "documentId": "120002",
+      "status": "partial",
+      "filledFields": "1",
+      "totalFields": "45",
+      "sessionStatus": "completed"
+    }
+  ],
+  "messages": [],
+  "stdout": "sessionId\tdocumentId\tstatus\tfilledFields\ttotalFields\tsessionStatus\n180002\t120002\tpartial\t1\t45\tcompleted\n",
+  "stderr": "",
+  "execution_time_ms": 106
+}

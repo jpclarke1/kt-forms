@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE users SET roleId = (SELECT id FROM roles WHERE name = 'User' AND isSystem = true LIMIT 1) WHERE roleId IS NULL;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute UPDATE users SET roleId = (SELECT id FROM roles WHERE name = 'User' AND isSystem = true LIMIT 1) WHERE roleId IS NULL;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 57
+}

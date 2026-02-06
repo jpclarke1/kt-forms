@@ -1,0 +1,8 @@
+{
+  "query": "SELECT sdg.session_id, sdg.document_group_id, dg.name as group_name, COUNT(dgi.id) as document_count\nFROM session_document_groups sdg\nLEFT JOIN document_groups dg ON sdg.document_group_id = dg.id\nLEFT JOIN document_group_items dgi ON dg.id = dgi.document_group_id\nGROUP BY sdg.session_id, sdg.document_group_id, dg.name\nLIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT sdg.session_id, sdg.document_group_id, dg.name as group_name, COUNT(dgi.id) as document_count\nFROM session_document_groups sdg\nLEFT JOIN document_groups dg ON sdg.document_group_id = dg.id\nLEFT JOIN document_group_items dgi ON dg.id = dgi.document_group_id\nGROUP BY sdg.session_id, sdg.document_group_id, dg.name\nLIMIT 20;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'sdg.document_group_id' in 'on clause'"
+  ]
+}

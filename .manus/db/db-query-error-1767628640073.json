@@ -1,0 +1,8 @@
+{
+  "query": "SELECT DISTINCT p.id, p.firstName, p.lastName\nFROM patients p\nINNER JOIN patient_form_sessions pfs ON p.id = pfs.patientId\nINNER JOIN session_document_groups sdg ON pfs.id = sdg.sessionId\nINNER JOIN document_completion_status dcs ON sdg.id = dcs.sessionDocumentGroupId\nLIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT DISTINCT p.id, p.firstName, p.lastName\nFROM patients p\nINNER JOIN patient_form_sessions pfs ON p.id = pfs.patientId\nINNER JOIN session_document_groups sdg ON pfs.id = sdg.sessionId\nINNER JOIN document_completion_status dcs ON sdg.id = dcs.sessionDocumentGroupId\nLIMIT 5;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'dcs.sessiondocumentgroupid' in 'on clause'"
+  ]
+}

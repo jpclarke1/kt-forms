@@ -1,0 +1,22 @@
+{
+  "query": "SELECT id, name, description, isSystem FROM roles ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, description, isSystem FROM roles ORDER BY id;",
+  "rows": [
+    {
+      "id": "90123",
+      "name": "Admin",
+      "description": "Full system access - can manage all settings, users, and documents",
+      "isSystem": "1"
+    },
+    {
+      "id": "90124",
+      "name": "User",
+      "description": "Basic access - can manage patients and send forms",
+      "isSystem": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tdescription\tisSystem\n90123\tAdmin\tFull system access - can manage all settings, users, and documents\t1\n90124\tUser\tBasic access - can manage patients and send forms\t1\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

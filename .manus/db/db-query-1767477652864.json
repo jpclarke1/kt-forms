@@ -1,0 +1,448 @@
+{
+  "query": "SELECT id, code, name, category FROM visit_types WHERE isActive = true ORDER BY category, name",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, code, name, category FROM visit_types WHERE isActive = true ORDER BY category, name",
+  "rows": [
+    {
+      "id": "90002",
+      "code": "1 WK VISIT",
+      "name": "1 Week Developmental Screening",
+      "category": "well_visit"
+    },
+    {
+      "id": "90019",
+      "code": "18M well",
+      "name": "18 month Well Visit",
+      "category": "well_visit"
+    },
+    {
+      "id": "90003",
+      "code": "2 WK VISIT",
+      "name": "2 Week Developmental Screening",
+      "category": "well_visit"
+    },
+    {
+      "id": "90022",
+      "code": "30M Wel",
+      "name": "30 Months Well Visit",
+      "category": "well_visit"
+    },
+    {
+      "id": "90013",
+      "code": "9M Well",
+      "name": "9 months Well Visit",
+      "category": "well_visit"
+    },
+    {
+      "id": "90033",
+      "code": "ADULT WELL",
+      "name": "ADULT WELL EXAM",
+      "category": "well_visit"
+    },
+    {
+      "id": "90006",
+      "code": "EST 1M",
+      "name": "EST PT 1 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90015",
+      "code": "EST 12 M",
+      "name": "EST PT 12 MONTH CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90030",
+      "code": "EST 12-17Y",
+      "name": "EST PT 12-17 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90017",
+      "code": "EST 15 M",
+      "name": "EST PT 15 MONTH CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90032",
+      "code": "EST 18-21Y",
+      "name": "EST PT 18 AND OVER CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90008",
+      "code": "EST 2M",
+      "name": "EST PT 2 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90021",
+      "code": "EST 2Y",
+      "name": "EST PT 2 Year Well Visit",
+      "category": "well_visit"
+    },
+    {
+      "id": "90024",
+      "code": "EST 3-4 YR",
+      "name": "EST PT 3-4 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90010",
+      "code": "EST 4M",
+      "name": "EST PT 4 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90026",
+      "code": "EST 5-8YR",
+      "name": "EST PT 5-8 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90012",
+      "code": "EST 6M",
+      "name": "EST PT 6 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90028",
+      "code": "EST 9-11YR",
+      "name": "EST PT 9-11 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90035",
+      "code": "IHA",
+      "name": "INITIAL HEALTH ASSESSMENT",
+      "category": "well_visit"
+    },
+    {
+      "id": "90018",
+      "code": "NEW 18 M",
+      "name": "NEW 18 MONTHS",
+      "category": "well_visit"
+    },
+    {
+      "id": "90005",
+      "code": "NEW 1M",
+      "name": "NEW PT 1 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90014",
+      "code": "NEW 12 M",
+      "name": "NEW PT 12 MONTH CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90029",
+      "code": "NEW 12-17Y",
+      "name": "NEW PT 12-17 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90016",
+      "code": "NEW15 M",
+      "name": "NEW PT 15 MONTH CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90007",
+      "code": "NEW 2M",
+      "name": "NEW PT 2 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90020",
+      "code": "NEW 2Y",
+      "name": "NEW PT 2 Year Well Visit",
+      "category": "well_visit"
+    },
+    {
+      "id": "90023",
+      "code": "NEW 3-4 YR",
+      "name": "NEW PT 3-4 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90009",
+      "code": "NEW 4M",
+      "name": "NEW PT 4 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90025",
+      "code": "NEW 5-8 YR",
+      "name": "NEW PT 5-8 YR CHECK UPS",
+      "category": "well_visit"
+    },
+    {
+      "id": "90011",
+      "code": "NEW 6M",
+      "name": "NEW PT 6 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90027",
+      "code": "NEW 9-11YR",
+      "name": "NEW PT 9-11 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90031",
+      "code": "NEW 18-21Y",
+      "name": "NEW PT OVER 18 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90004",
+      "code": "NEWBORN",
+      "name": "NEWBORN VISIT",
+      "category": "well_visit"
+    },
+    {
+      "id": "90034",
+      "code": "KTMGF WELL",
+      "name": "WELL VISIT",
+      "category": "well_visit"
+    },
+    {
+      "id": "90036",
+      "code": "ADULT SICK",
+      "name": "ADULT SICK VISIT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90039",
+      "code": "NEWSICK",
+      "name": "NEW PATIENT SICK VISIT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90037",
+      "code": "EST-SICK",
+      "name": "SICK ESTABLISHED PATIENT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90038",
+      "code": "KTMGF SICK",
+      "name": "SICK VIST",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90041",
+      "code": "WALKIN",
+      "name": "WALK IN SICK VISIT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90043",
+      "code": "ADDMEDFU",
+      "name": "ADD MED RECHECK",
+      "category": "follow_up"
+    },
+    {
+      "id": "90044",
+      "code": "MED CHECK",
+      "name": "ADHD MED CHECK EXAM",
+      "category": "follow_up"
+    },
+    {
+      "id": "90046",
+      "code": "KTMGF F UP",
+      "name": "FOLLOW UP",
+      "category": "follow_up"
+    },
+    {
+      "id": "90042",
+      "code": "ADULT F/U",
+      "name": "FOLLOW UP (ADULT)",
+      "category": "follow_up"
+    },
+    {
+      "id": "90045",
+      "code": "F/U",
+      "name": "Follow Up Visit",
+      "category": "follow_up"
+    },
+    {
+      "id": "90047",
+      "code": "TBREAD",
+      "name": "TB TEST READING",
+      "category": "follow_up"
+    },
+    {
+      "id": "90048",
+      "code": "COVID 1",
+      "name": "1st Vaccination",
+      "category": "shot_visit"
+    },
+    {
+      "id": "90049",
+      "code": "COVID 2",
+      "name": "2nd Vaccination",
+      "category": "shot_visit"
+    },
+    {
+      "id": "90050",
+      "code": "COVIDBOS",
+      "name": "COVID VACCINE- BOOSTER SHOT",
+      "category": "shot_visit"
+    },
+    {
+      "id": "90051",
+      "code": "FLUSHOT",
+      "name": "FLU SHOT VISIT",
+      "category": "shot_visit"
+    },
+    {
+      "id": "90052",
+      "code": "SHOT VISIT",
+      "name": "SHOT VISIT",
+      "category": "shot_visit"
+    },
+    {
+      "id": "90053",
+      "code": "TB TEST",
+      "name": "TB TEST ADMININSTRATION",
+      "category": "shot_visit"
+    },
+    {
+      "id": "90054",
+      "code": "Adults",
+      "name": "Adults Telehealth",
+      "category": "telehealth"
+    },
+    {
+      "id": "90055",
+      "code": "NEWTELE",
+      "name": "INITIAL TELEHEALTH VISIT",
+      "category": "telehealth"
+    },
+    {
+      "id": "90058",
+      "code": "THLABS",
+      "name": "TELEHEALTH ABNORMAL LABS",
+      "category": "telehealth"
+    },
+    {
+      "id": "90056",
+      "code": "TELEFU",
+      "name": "TELEHEALTH FOLLOW UP",
+      "category": "telehealth"
+    },
+    {
+      "id": "90057",
+      "code": "TELEVST",
+      "name": "TELEHEALTH VISIT",
+      "category": "telehealth"
+    },
+    {
+      "id": "90059",
+      "code": "2ND OPIN",
+      "name": "2ND OPINION",
+      "category": "other"
+    },
+    {
+      "id": "90060",
+      "code": "ADDEVAL",
+      "name": "ADD- INITIAL EVALUATION",
+      "category": "other"
+    },
+    {
+      "id": "90061",
+      "code": "CIRCUMC",
+      "name": "CIRCUMCISION",
+      "category": "other"
+    },
+    {
+      "id": "90062",
+      "code": "COURTESY",
+      "name": "COURTESY VISIT",
+      "category": "other"
+    },
+    {
+      "id": "90063",
+      "code": "FAMILY",
+      "name": "FAMILY PLANNING",
+      "category": "other"
+    },
+    {
+      "id": "90064",
+      "code": "FORMS",
+      "name": "FORMS TO BE FILLED OUT",
+      "category": "other"
+    },
+    {
+      "id": "90065",
+      "code": "HOLIDAY",
+      "name": "HOLIDAY",
+      "category": "other"
+    },
+    {
+      "id": "90066",
+      "code": "IDCONS",
+      "name": "ID CONSULT",
+      "category": "other"
+    },
+    {
+      "id": "90040",
+      "code": "INGRNTN",
+      "name": "INGROWN TOENAIL",
+      "category": "other"
+    },
+    {
+      "id": "90067",
+      "code": "Lead Test",
+      "name": "Lead Testing",
+      "category": "other"
+    },
+    {
+      "id": "90068",
+      "code": "TOMEET",
+      "name": "MEET AND GREET INTERVIEW",
+      "category": "other"
+    },
+    {
+      "id": "90069",
+      "code": "PAP SMEAR",
+      "name": "PAP SMEAR",
+      "category": "other"
+    },
+    {
+      "id": "90070",
+      "code": "PREOP",
+      "name": "PRE OP EXAM",
+      "category": "other"
+    },
+    {
+      "id": "90071",
+      "code": "SPORTS",
+      "name": "SPORTS PHYSICAL",
+      "category": "other"
+    },
+    {
+      "id": "90072",
+      "code": "VISION",
+      "name": "Vision visit",
+      "category": "other"
+    },
+    {
+      "id": "90073",
+      "code": "WART TX",
+      "name": "WART TREATMENT",
+      "category": "other"
+    },
+    {
+      "id": "90074",
+      "code": "WOUND CARE",
+      "name": "WOUND CARE",
+      "category": "other"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tcode\tname\tcategory\n90002\t1 WK VISIT\t1 Week Developmental Screening\twell_visit\n90019\t18M well\t18 month Well Visit\twell_visit\n90003\t2 WK VISIT\t2 Week Developmental Screening\twell_visit\n90022\t30M Wel\t30 Months Well Visit\twell_visit\n90013\t9M Well\t9 months Well Visit\twell_visit\n90033\tADULT WELL\tADULT WELL EXAM\twell_visit\n90006\tEST 1M\tEST PT 1 MONTH CHECKUP\twell_visit\n90015\tEST 12 M\tEST PT 12 MONTH CHECK UP\twell_visit\n90030\tEST 12-17Y\tEST PT 12-17 YR CHECK UP\twell_visit\n90017\tEST 15 M\tEST PT 15 MONTH CHECK UP\twell_visit\n90032\tEST 18-21Y\tEST PT 18 AND OVER CHECK UP\twell_visit\n90008\tEST 2M\tEST PT 2 MONTH CHECKUP\twell_visit\n90021\tEST 2Y\tEST PT 2 Year Well Visit\twell_visit\n90024\tEST 3-4 YR\tEST PT 3-4 YR CHECK UP\twell_visit\n90010\tEST 4M\tEST PT 4 MONTH CHECKUP\twell_visit\n90026\tEST 5-8YR\tEST PT 5-8 YR CHECK UP\twell_visit\n90012\tEST 6M\tEST PT 6 MONTH CHECKUP\twell_visit\n90028\tEST 9-11YR\tEST PT 9-11 YR CHECK UP\twell_visit\n90035\tIHA\tINITIAL HEALTH ASSESSMENT\twell_visit\n90018\tNEW 18 M\tNEW 18 MONTHS\twell_visit\n90005\tNEW 1M\tNEW PT 1 MONTH CHECKUP\twell_visit\n90014\tNEW 12 M\tNEW PT 12 MONTH CHECK UP\twell_visit\n90029\tNEW 12-17Y\tNEW PT 12-17 YR CHECK UP\twell_visit\n90016\tNEW15 M\tNEW PT 15 MONTH CHECK UP\twell_visit\n90007\tNEW 2M\tNEW PT 2 MONTH CHECKUP\twell_visit\n90020\tNEW 2Y\tNEW PT 2 Year Well Visit\twell_visit\n90023\tNEW 3-4 YR\tNEW PT 3-4 YR CHECK UP\twell_visit\n90009\tNEW 4M\tNEW PT 4 MONTH CHECKUP\twell_visit\n90025\tNEW 5-8 YR\tNEW PT 5-8 YR CHECK UPS\twell_visit\n90011\tNEW 6M\tNEW PT 6 MONTH CHECKUP\twell_visit\n90027\tNEW 9-11YR\tNEW PT 9-11 YR CHECK UP\twell_visit\n90031\tNEW 18-21Y\tNEW PT OVER 18 YR CHECK UP\twell_visit\n90004\tNEWBORN\tNEWBORN VISIT\twell_visit\n90034\tKTMGF WELL\tWELL VISIT\twell_visit\n90036\tADULT SICK\tADULT SICK VISIT\tsick_visit\n90039\tNEWSICK\tNEW PATIENT SICK VISIT\tsick_visit\n90037\tEST-SICK\tSICK ESTABLISHED PATIENT\tsick_visit\n90038\tKTMGF SICK\tSICK VIST\tsick_visit\n90041\tWALKIN\tWALK IN SICK VISIT\tsick_visit\n90043\tADDMEDFU\tADD MED RECHECK\tfollow_up\n90044\tMED CHECK\tADHD MED CHECK EXAM\tfollow_up\n90046\tKTMGF F UP\tFOLLOW UP\tfollow_up\n90042\tADULT F/U\tFOLLOW UP (ADULT)\tfollow_up\n90045\tF/U\tFollow Up Visit\tfollow_up\n90047\tTBREAD\tTB TEST READING\tfollow_up\n90048\tCOVID 1\t1st Vaccination\tshot_visit\n90049\tCOVID 2\t2nd Vaccination\tshot_visit\n90050\tCOVIDBOS\tCOVID VACCINE- BOOSTER SHOT\tshot_visit\n90051\tFLUSHOT\tFLU SHOT VISIT\tshot_visit\n90052\tSHOT VISIT\tSHOT VISIT\tshot_visit\n90053\tTB TEST\tTB TEST ADMININSTRATION\tshot_visit\n90054\tAdults\tAdults Telehealth\ttelehealth\n90055\tNEWTELE\tINITIAL TELEHEALTH VISIT\ttelehealth\n90058\tTHLABS\tTELEHEALTH ABNORMAL LABS\ttelehealth\n90056\tTELEFU\tTELEHEALTH FOLLOW UP\ttelehealth\n90057\tTELEVST\tTELEHEALTH VISIT\ttelehealth\n90059\t2ND OPIN\t2ND OPINION\tother\n90060\tADDEVAL\tADD- INITIAL EVALUATION\tother\n90061\tCIRCUMC\tCIRCUMCISION\tother\n90062\tCOURTESY\tCOURTESY VISIT\tother\n90063\tFAMILY\tFAMILY PLANNING\tother\n90064\tFORMS\tFORMS TO BE FILLED OUT\tother\n90065\tHOLIDAY\tHOLIDAY\tother\n90066\tIDCONS\tID CONSULT\tother\n90040\tINGRNTN\tINGROWN TOENAIL\tother\n90067\tLead Test\tLead Testing\tother\n90068\tTOMEET\tMEET AND GREET INTERVIEW\tother\n90069\tPAP SMEAR\tPAP SMEAR\tother\n90070\tPREOP\tPRE OP EXAM\tother\n90071\tSPORTS\tSPORTS PHYSICAL\tother\n90072\tVISION\tVision visit\tother\n90073\tWART TX\tWART TREATMENT\tother\n90074\tWOUND CARE\tWOUND CARE\tother\n",
+  "stderr": "",
+  "execution_time_ms": 61
+}

@@ -1,0 +1,13 @@
+{
+  "query": "SELECT accessToken FROM patient_form_sessions ORDER BY id DESC LIMIT 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT accessToken FROM patient_form_sessions ORDER BY id DESC LIMIT 1;",
+  "rows": [
+    {
+      "accessToken": "7cfd5555430050558306026a080510d36d562087b8f040c23f045b7107a8be96"
+    }
+  ],
+  "messages": [],
+  "stdout": "accessToken\n7cfd5555430050558306026a080510d36d562087b8f040c23f045b7107a8be96\n",
+  "stderr": "",
+  "execution_time_ms": 62
+}

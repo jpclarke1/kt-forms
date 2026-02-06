@@ -1,0 +1,28 @@
+id,clinic_name,clinic_phone_number,createdAt,updatedAt,forms_message_template_en,forms_message_template_es,clinic_email,forms_email_subject_en,forms_email_subject_es,forms_email_template_en,forms_email_template_es,clinic_logo_url,clinic_primary_color,clinic_address,clinic_website,email_header_html,email_footer_html,email_styles_css
+1,Kids & Teens Medical Group,(818) 361-5437,2026-01-03 18:41:45,2026-01-06 01:34:12,"Hi [patient_first_name]! We're looking forward to seeing you on [appointment_date] at [appointment_time]. Want to breeze through check-in? Complete your digital forms now in just 2 min and save time when you arrive! [form_link]
+
+Questions? Call us at [clinic_phone].","Hola [patient_name]! Estamos deseando verlo en [appointment_date] en [appointment_time]. ¿Quieres pasar el check-in? ¡Completa tus formularios digitales ahora en solo 2 minutos y ahorra tiempo cuando llegues! [form_link]
+
+Preguntas? Llámenos al [clinic_phone].",,[clinic_name] - Please Complete Your Medical Forms,[clinic_name] - Por Favor Complete Sus Formularios Médicos,"Dear [patient_name],
+
+You have an upcoming appointment at [clinic_name] on [appointment_date] at [appointment_time].
+
+Please complete your medical forms before your visit by clicking the link below:
+
+[form_link]
+
+If you have any questions, please call us at [clinic_phone].
+
+Thank you,
+[clinic_name]","Estimado/a [patient_name],
+
+Tiene una cita próxima en [clinic_name] el [appointment_date] a las [appointment_time].
+
+Por favor complete sus formularios médicos antes de su visita haciendo clic en el enlace a continuación:
+
+[form_link]
+
+Si tiene alguna pregunta, llámenos al [clinic_phone].
+
+Gracias,
+[clinic_name]",,#2563eb,,,,,

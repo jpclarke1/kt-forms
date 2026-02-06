@@ -1,0 +1,46 @@
+{
+  "query": "SELECT id, name, email, role FROM users ORDER BY role, name LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, email, role FROM users ORDER BY role, name LIMIT 20;",
+  "rows": [
+    {
+      "id": "390693",
+      "name": "Ishara Samod",
+      "email": "ishara.samod@ktdoctor.com",
+      "role": "user"
+    },
+    {
+      "id": "992505",
+      "name": "Melon Perera",
+      "email": "melon.perera@ktdoctor.com",
+      "role": "user"
+    },
+    {
+      "id": "991257",
+      "name": "Test Communication User",
+      "email": "test-comm-1767631415698@test.com",
+      "role": "user"
+    },
+    {
+      "id": "660070",
+      "name": "hirushi.guruge",
+      "email": "hirushi.guruge@ktdoctor.com",
+      "role": "user"
+    },
+    {
+      "id": "660069",
+      "name": "thisuri.guruge",
+      "email": "thisuri.guruge@ktdoctor.com",
+      "role": "user"
+    },
+    {
+      "id": "1",
+      "name": "Joshua Clarke",
+      "email": "joshua.clarke@ktdoctor.com",
+      "role": "admin"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\temail\trole\n390693\tIshara Samod\tishara.samod@ktdoctor.com\tuser\n992505\tMelon Perera\tmelon.perera@ktdoctor.com\tuser\n991257\tTest Communication User\ttest-comm-1767631415698@test.com\tuser\n660070\thirushi.guruge\thirushi.guruge@ktdoctor.com\tuser\n660069\tthisuri.guruge\tthisuri.guruge@ktdoctor.com\tuser\n1\tJoshua Clarke\tjoshua.clarke@ktdoctor.com\tadmin\n",
+  "stderr": "",
+  "execution_time_ms": 105
+}

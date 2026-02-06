@@ -1,0 +1,13 @@
+{
+  "query": "SELECT accessToken FROM patient_form_sessions WHERE id = (SELECT MAX(id) FROM patient_form_sessions);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT accessToken FROM patient_form_sessions WHERE id = (SELECT MAX(id) FROM patient_form_sessions);",
+  "rows": [
+    {
+      "accessToken": "d059176a0767509bbb0bff1578323142ff0861a998bb7f8f3d0dd582a444b56c"
+    }
+  ],
+  "messages": [],
+  "stdout": "accessToken\nd059176a0767509bbb0bff1578323142ff0861a998bb7f8f3d0dd582a444b56c\n",
+  "stderr": "",
+  "execution_time_ms": 64
+}

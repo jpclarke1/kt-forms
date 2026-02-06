@@ -1,0 +1,16 @@
+{
+  "query": "SELECT DISTINCT pfs.patientId, dg.name as consentGroupName, dcs.status, pfs.createdAt\nFROM document_completion_status dcs \nJOIN patient_form_sessions pfs ON dcs.sessionId = pfs.id \nJOIN session_document_groups sdg ON sdg.sessionId = pfs.id \nJOIN document_groups dg ON sdg.documentGroupId = dg.id \nWHERE dg.isConsent = 1 AND dcs.status = 'completed' \nORDER BY pfs.patientId, pfs.createdAt DESC;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT DISTINCT pfs.patientId, dg.name as consentGroupName, dcs.status, pfs.createdAt\nFROM document_completion_status dcs \nJOIN patient_form_sessions pfs ON dcs.sessionId = pfs.id \nJOIN session_document_groups sdg ON sdg.sessionId = pfs.id \nJOIN document_groups dg ON sdg.documentGroupId = dg.id \nWHERE dg.isConsent = 1 AND dcs.status = 'completed' \nORDER BY pfs.patientId, pfs.createdAt DESC;",
+  "rows": [
+    {
+      "patientId": "1",
+      "consentGroupName": "Adult Consents",
+      "status": "completed",
+      "createdAt": "2026-01-04 03:14:37"
+    }
+  ],
+  "messages": [],
+  "stdout": "patientId\tconsentGroupName\tstatus\tcreatedAt\n1\tAdult Consents\tcompleted\t2026-01-04 03:14:37\n",
+  "stderr": "",
+  "execution_time_ms": 60
+}

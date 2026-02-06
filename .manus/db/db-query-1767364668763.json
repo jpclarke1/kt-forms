@@ -1,0 +1,30 @@
+{
+  "query": "SELECT id, accessToken FROM patient_form_sessions ORDER BY id DESC LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, accessToken FROM patient_form_sessions ORDER BY id DESC LIMIT 5;",
+  "rows": [
+    {
+      "id": "90003",
+      "accessToken": "d2444e6f6c25f3ff12a95fdb6b223296a21a89ba8133b28a4943434ce3bee69c"
+    },
+    {
+      "id": "90002",
+      "accessToken": "f31af1b511ded3ca23e60073c932fada61c42b5f4ff220c0035f3e05e844c13f"
+    },
+    {
+      "id": "90001",
+      "accessToken": "46b6a9e7218bcfac3c8ea7c77dbad50c71ff34d64cf5d4f78ff53a531947b6b0"
+    },
+    {
+      "id": "60003",
+      "accessToken": "faf788ce779cda8ee4c376f131461c7df96699205019dc39aaf8a56edfb9dbe4"
+    },
+    {
+      "id": "60002",
+      "accessToken": "c558c854a5e8dab40588826b983eb4ae0303bef6f37c48267ac7019bd1268387"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\taccessToken\n90003\td2444e6f6c25f3ff12a95fdb6b223296a21a89ba8133b28a4943434ce3bee69c\n90002\tf31af1b511ded3ca23e60073c932fada61c42b5f4ff220c0035f3e05e844c13f\n90001\t46b6a9e7218bcfac3c8ea7c77dbad50c71ff34d64cf5d4f78ff53a531947b6b0\n60003\tfaf788ce779cda8ee4c376f131461c7df96699205019dc39aaf8a56edfb9dbe4\n60002\tc558c854a5e8dab40588826b983eb4ae0303bef6f37c48267ac7019bd1268387\n",
+  "stderr": "",
+  "execution_time_ms": 56
+}

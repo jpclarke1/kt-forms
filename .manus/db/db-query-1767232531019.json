@@ -1,0 +1,16 @@
+{
+  "query": "SELECT id, code, name, isActive FROM visit_types;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, code, name, isActive FROM visit_types;",
+  "rows": [
+    {
+      "id": "1",
+      "code": "TEST_VISIT_TYPE",
+      "name": "Updated Test Visit Type",
+      "isActive": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tcode\tname\tisActive\n1\tTEST_VISIT_TYPE\tUpdated Test Visit Type\t1\n",
+  "stderr": "",
+  "execution_time_ms": 57
+}

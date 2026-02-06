@@ -1,0 +1,18 @@
+{
+  "query": "SELECT pfs.id, pfs.patientId, pfs.documentGroupId, pfs.status, dg.name as groupName, dg.isConsent \nFROM patient_form_sessions pfs \nLEFT JOIN document_groups dg ON pfs.documentGroupId = dg.id \nWHERE pfs.accessToken = '5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT pfs.id, pfs.patientId, pfs.documentGroupId, pfs.status, dg.name as groupName, dg.isConsent \nFROM patient_form_sessions pfs \nLEFT JOIN document_groups dg ON pfs.documentGroupId = dg.id \nWHERE pfs.accessToken = '5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9';",
+  "rows": [
+    {
+      "id": "180003",
+      "patientId": "1",
+      "documentGroupId": "240019",
+      "status": "in_progress",
+      "groupName": "Shot Visit",
+      "isConsent": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientId\tdocumentGroupId\tstatus\tgroupName\tisConsent\n180003\t1\t240019\tin_progress\tShot Visit\t0\n",
+  "stderr": "",
+  "execution_time_ms": 55
+}

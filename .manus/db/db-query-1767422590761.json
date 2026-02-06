@@ -1,0 +1,22 @@
+{
+  "query": "SELECT id, accessToken, status, expiresAt FROM patient_form_sessions WHERE accessToken LIKE 'd83a68ab%' OR accessToken LIKE 'b505837%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, accessToken, status, expiresAt FROM patient_form_sessions WHERE accessToken LIKE 'd83a68ab%' OR accessToken LIKE 'b505837%';",
+  "rows": [
+    {
+      "id": "150001",
+      "accessToken": "b505837cada75cde2311a051bc1313dc285248aeb3d229721d0f7977df1ed71e",
+      "status": "pending",
+      "expiresAt": "2026-01-10 06:39:22"
+    },
+    {
+      "id": "150002",
+      "accessToken": "d83a68ab0fb573d41e9954fbc6963bf2f485c9205488d9d1dc4475ade1dbdf1a",
+      "status": "pending",
+      "expiresAt": "2026-01-10 06:41:14"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\taccessToken\tstatus\texpiresAt\n150001\tb505837cada75cde2311a051bc1313dc285248aeb3d229721d0f7977df1ed71e\tpending\t2026-01-10 06:39:22\n150002\td83a68ab0fb573d41e9954fbc6963bf2f485c9205488d9d1dc4475ade1dbdf1a\tpending\t2026-01-10 06:41:14\n",
+  "stderr": "",
+  "execution_time_ms": 113
+}

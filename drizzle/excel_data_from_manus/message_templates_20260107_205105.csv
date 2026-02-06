@@ -1,0 +1,23 @@
+id,name,type,content,language,isDefault,isActive,createdBy,createdAt,updatedAt
+1,Appointment Reminder - Forms Incomplete (English),appointment_reminder_forms_incomplete,"Hi [patient_first_name]! This is a reminder about your appointment at [location] on [appointment_date] at [appointment_time].
+
+Please complete your forms before your visit: [form_link]
+
+Questions? Call us at [clinic_phone].",en,1,1,1,2026-01-03 08:19:48,2026-01-03 08:19:48
+2,Appointment Reminder - Forms Complete (English),appointment_reminder_forms_complete,"Hi [patient_first_name]! This is a reminder about your appointment at [location] on [appointment_date] at [appointment_time].
+
+Thank you for completing your forms! We look forward to seeing you.
+
+Questions? Call us at [clinic_phone].",en,1,1,1,2026-01-03 08:19:48,2026-01-03 08:19:48
+3,Appointment Reminder - Forms Incomplete (Spanish),appointment_reminder_forms_incomplete,"¡Hola [patient_first_name]! Este es un recordatorio de su cita en [location] el [appointment_date] a las [appointment_time].
+
+Por favor complete sus formularios antes de su visita: [form_link]
+
+¿Preguntas? Llámenos al [clinic_phone].",es,1,1,1,2026-01-03 08:19:48,2026-01-03 08:19:48
+4,Appointment Reminder - Forms Complete (Spanish),appointment_reminder_forms_complete,"¡Hola [patient_first_name]! Este es un recordatorio de su cita en [location] el [appointment_date] a las [appointment_time].
+
+¡Gracias por completar sus formularios! Esperamos verle pronto.
+
+¿Preguntas? Llámenos al [clinic_phone].",es,1,1,1,2026-01-03 08:19:48,2026-01-03 08:19:48
+5,Recall - Physical Due (English),recall,Hi [patient_first_name]! It's time for your annual physical at [clinic_name]. Please call us at [clinic_phone] to schedule your appointment.,en,1,1,1,2026-01-03 08:19:48,2026-01-03 08:19:48
+6,Recall - Physical Due (Spanish),recall,¡Hola [patient_first_name]! Es hora de su examen físico anual en [clinic_name]. Por favor llámenos al [clinic_phone] para programar su cita.,es,1,1,1,2026-01-03 08:19:48,2026-01-03 08:19:48

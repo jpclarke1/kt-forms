@@ -1,0 +1,35 @@
+{
+  "query": "SELECT id, name, s3Url FROM documents WHERE s3Url LIKE 'https://d2xsxph8kpxj0f.cloudfront.net/%' LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, s3Url FROM documents WHERE s3Url LIKE 'https://d2xsxph8kpxj0f.cloudfront.net/%' LIMIT 5;",
+  "rows": [
+    {
+      "id": "30001",
+      "name": "ASQ - 30 Month Questionnaire",
+      "s3Url": "https://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767225923529-05f4c90e6480be2c.pdf"
+    },
+    {
+      "id": "120001",
+      "name": "ASQ_2_Month_Questionnaire",
+      "s3Url": "https://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295845657_ASQ_2_Month_Questionnaire_b7162b27.pdf"
+    },
+    {
+      "id": "120002",
+      "name": "Vaccine_Screening_Checklist",
+      "s3Url": "https://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295846494_Vaccine_Screening_Checklist_a8b32990.pdf"
+    },
+    {
+      "id": "120003",
+      "name": "EPDS_Form",
+      "s3Url": "https://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295847250_EPDS_Form_9e125ef9.pdf"
+    },
+    {
+      "id": "120004",
+      "name": "Pediatic TB Risk Assessment",
+      "s3Url": "https://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295847742_Pediatic_TB_Risk_Assessment_1890dfb6.pdf"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\ts3Url\n30001\tASQ - 30 Month Questionnaire\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767225923529-05f4c90e6480be2c.pdf\n120001\tASQ_2_Month_Questionnaire\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295845657_ASQ_2_Month_Questionnaire_b7162b27.pdf\n120002\tVaccine_Screening_Checklist\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295846494_Vaccine_Screening_Checklist_a8b32990.pdf\n120003\tEPDS_Form\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295847250_EPDS_Form_9e125ef9.pdf\n120004\tPediatic TB Risk Assessment\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295847742_Pediatic_TB_Risk_Assessment_1890dfb6.pdf\n",
+  "stderr": "",
+  "execution_time_ms": 48
+}

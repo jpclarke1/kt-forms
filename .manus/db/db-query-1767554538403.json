@@ -1,0 +1,22 @@
+{
+  "query": "SELECT status, COUNT(*) as count FROM patient_form_sessions GROUP BY status ORDER BY status;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT status, COUNT(*) as count FROM patient_form_sessions GROUP BY status ORDER BY status;",
+  "rows": [
+    {
+      "status": "pending",
+      "count": "16"
+    },
+    {
+      "status": "in_progress",
+      "count": "10"
+    },
+    {
+      "status": "completed",
+      "count": "4"
+    }
+  ],
+  "messages": [],
+  "stdout": "status\tcount\npending\t16\nin_progress\t10\ncompleted\t4\n",
+  "stderr": "",
+  "execution_time_ms": 124
+}

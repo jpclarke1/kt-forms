@@ -1,0 +1,8 @@
+{
+  "query": "ALTER TABLE `patients` ADD `smsOptOut` boolean DEFAULT false NOT NULL;\nALTER TABLE `patients` ADD `smsOptOutAt` timestamp;\nALTER TABLE `patients` ADD `smsOptOutMethod` enum('patient_request','admin_action');",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute ALTER TABLE `patients` ADD `smsOptOut` boolean DEFAULT false NOT NULL;\nALTER TABLE `patients` ADD `smsOptOutAt` timestamp;\nALTER TABLE `patients` ADD `smsOptOutMethod` enum('patient_request','admin_action');",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1060 (42S21) at line 1: Duplicate column name 'smsOptOut'"
+  ]
+}

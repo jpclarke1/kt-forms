@@ -1,0 +1,19 @@
+{
+  "query": "SELECT sdg.*, dg.name as groupName, dg.isConsent \nFROM session_document_groups sdg \nJOIN document_groups dg ON sdg.documentGroupId = dg.id \nWHERE sdg.sessionId = (\n  SELECT id FROM patient_form_sessions \n  WHERE accessToken = '5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9'\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT sdg.*, dg.name as groupName, dg.isConsent \nFROM session_document_groups sdg \nJOIN document_groups dg ON sdg.documentGroupId = dg.id \nWHERE sdg.sessionId = (\n  SELECT id FROM patient_form_sessions \n  WHERE accessToken = '5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9'\n);",
+  "rows": [
+    {
+      "id": "30003",
+      "sessionId": "180003",
+      "documentGroupId": "240012",
+      "addedBy": "1",
+      "addedAt": "2026-01-04 06:42:49",
+      "groupName": "Adult Consents",
+      "isConsent": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tsessionId\tdocumentGroupId\taddedBy\taddedAt\tgroupName\tisConsent\n30003\t180003\t240012\t1\t2026-01-04 06:42:49\tAdult Consents\t1\n",
+  "stderr": "",
+  "execution_time_ms": 52
+}

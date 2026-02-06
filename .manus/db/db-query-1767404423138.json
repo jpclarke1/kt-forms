@@ -1,0 +1,366 @@
+{
+  "query": "SELECT id, name FROM roles ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name FROM roles ORDER BY id;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Admin"
+    },
+    {
+      "id": "2",
+      "name": "User"
+    },
+    {
+      "id": "90005",
+      "name": "Front Desk 1767383779948"
+    },
+    {
+      "id": "90006",
+      "name": "Updated Role 1767383779967"
+    },
+    {
+      "id": "90008",
+      "name": "Custom Permissions 1767383780030"
+    },
+    {
+      "id": "90009",
+      "name": "Front Desk 1767385051672"
+    },
+    {
+      "id": "90010",
+      "name": "Updated Role 1767385051685"
+    },
+    {
+      "id": "90012",
+      "name": "Custom Permissions 1767385051742"
+    },
+    {
+      "id": "90013",
+      "name": "Front Desk 1767385837565"
+    },
+    {
+      "id": "90014",
+      "name": "Updated Role 1767385837578"
+    },
+    {
+      "id": "90016",
+      "name": "Custom Permissions 1767385837636"
+    },
+    {
+      "id": "90017",
+      "name": "Front Desk 1767386849792"
+    },
+    {
+      "id": "90018",
+      "name": "Updated Role 1767386849807"
+    },
+    {
+      "id": "90020",
+      "name": "Custom Permissions 1767386849868"
+    },
+    {
+      "id": "90021",
+      "name": "Front Desk 1767387664491"
+    },
+    {
+      "id": "90022",
+      "name": "Updated Role 1767387664504"
+    },
+    {
+      "id": "90024",
+      "name": "Custom Permissions 1767387664557"
+    },
+    {
+      "id": "90025",
+      "name": "Front Desk 1767390788891"
+    },
+    {
+      "id": "90026",
+      "name": "Updated Role 1767390788903"
+    },
+    {
+      "id": "90028",
+      "name": "Custom Permissions 1767390788959"
+    },
+    {
+      "id": "90029",
+      "name": "Front Desk 1767391006957"
+    },
+    {
+      "id": "90030",
+      "name": "Updated Role 1767391006972"
+    },
+    {
+      "id": "90032",
+      "name": "Custom Permissions 1767391007030"
+    },
+    {
+      "id": "90033",
+      "name": "Front Desk 1767391254138"
+    },
+    {
+      "id": "90034",
+      "name": "Updated Role 1767391254151"
+    },
+    {
+      "id": "90036",
+      "name": "Custom Permissions 1767391254225"
+    },
+    {
+      "id": "90037",
+      "name": "Front Desk 1767391932543"
+    },
+    {
+      "id": "90038",
+      "name": "Updated Role 1767391932562"
+    },
+    {
+      "id": "90040",
+      "name": "Custom Permissions 1767391932679"
+    },
+    {
+      "id": "90041",
+      "name": "Front Desk 1767394754091"
+    },
+    {
+      "id": "90042",
+      "name": "Updated Role 1767394754104"
+    },
+    {
+      "id": "90044",
+      "name": "Custom Permissions 1767394754163"
+    },
+    {
+      "id": "90045",
+      "name": "Front Desk 1767395282852"
+    },
+    {
+      "id": "90046",
+      "name": "Updated Role 1767395282874"
+    },
+    {
+      "id": "90048",
+      "name": "Custom Permissions 1767395282934"
+    },
+    {
+      "id": "90049",
+      "name": "Front Desk 1767395619827"
+    },
+    {
+      "id": "90050",
+      "name": "Updated Role 1767395619841"
+    },
+    {
+      "id": "90052",
+      "name": "Custom Permissions 1767395619907"
+    },
+    {
+      "id": "90053",
+      "name": "Front Desk 1767395947924"
+    },
+    {
+      "id": "90054",
+      "name": "Updated Role 1767395947937"
+    },
+    {
+      "id": "90056",
+      "name": "Custom Permissions 1767395947991"
+    },
+    {
+      "id": "90057",
+      "name": "Front Desk 1767396854934"
+    },
+    {
+      "id": "90058",
+      "name": "Updated Role 1767396854947"
+    },
+    {
+      "id": "90060",
+      "name": "Custom Permissions 1767396854997"
+    },
+    {
+      "id": "90061",
+      "name": "Front Desk 1767396955613"
+    },
+    {
+      "id": "90062",
+      "name": "Updated Role 1767396955630"
+    },
+    {
+      "id": "90064",
+      "name": "Custom Permissions 1767396955707"
+    },
+    {
+      "id": "90065",
+      "name": "Front Desk 1767398131098"
+    },
+    {
+      "id": "90066",
+      "name": "Updated Role 1767398131110"
+    },
+    {
+      "id": "90068",
+      "name": "Custom Permissions 1767398131175"
+    },
+    {
+      "id": "90069",
+      "name": "Front Desk 1767398473347"
+    },
+    {
+      "id": "90070",
+      "name": "Updated Role 1767398473360"
+    },
+    {
+      "id": "90072",
+      "name": "Custom Permissions 1767398473427"
+    },
+    {
+      "id": "90073",
+      "name": "Front Desk 1767399052472"
+    },
+    {
+      "id": "90074",
+      "name": "Updated Role 1767399052486"
+    },
+    {
+      "id": "90076",
+      "name": "Custom Permissions 1767399052544"
+    },
+    {
+      "id": "90077",
+      "name": "Front Desk 1767399412199"
+    },
+    {
+      "id": "90078",
+      "name": "Updated Role 1767399412214"
+    },
+    {
+      "id": "90080",
+      "name": "Custom Permissions 1767399412281"
+    },
+    {
+      "id": "90081",
+      "name": "Front Desk 1767399846146"
+    },
+    {
+      "id": "90082",
+      "name": "Updated Role 1767399846169"
+    },
+    {
+      "id": "90084",
+      "name": "Custom Permissions 1767399846271"
+    },
+    {
+      "id": "90085",
+      "name": "Front Desk 1767400029726"
+    },
+    {
+      "id": "90086",
+      "name": "Updated Role 1767400029739"
+    },
+    {
+      "id": "90088",
+      "name": "Custom Permissions 1767400029810"
+    },
+    {
+      "id": "90089",
+      "name": "Front Desk 1767400563290"
+    },
+    {
+      "id": "90090",
+      "name": "Updated Role 1767400563348"
+    },
+    {
+      "id": "90092",
+      "name": "Custom Permissions 1767400563571"
+    },
+    {
+      "id": "90093",
+      "name": "Front Desk 1767401117827"
+    },
+    {
+      "id": "90094",
+      "name": "Updated Role 1767401117841"
+    },
+    {
+      "id": "90096",
+      "name": "Custom Permissions 1767401117908"
+    },
+    {
+      "id": "90097",
+      "name": "Front Desk 1767401601109"
+    },
+    {
+      "id": "90098",
+      "name": "Updated Role 1767401601122"
+    },
+    {
+      "id": "90100",
+      "name": "Custom Permissions 1767401601181"
+    },
+    {
+      "id": "90101",
+      "name": "Front Desk 1767401810862"
+    },
+    {
+      "id": "90102",
+      "name": "Updated Role 1767401810876"
+    },
+    {
+      "id": "90104",
+      "name": "Custom Permissions 1767401810936"
+    },
+    {
+      "id": "90105",
+      "name": "Front Desk 1767402114262"
+    },
+    {
+      "id": "90106",
+      "name": "Updated Role 1767402114284"
+    },
+    {
+      "id": "90108",
+      "name": "Custom Permissions 1767402114367"
+    },
+    {
+      "id": "90109",
+      "name": "Front Desk 1767402462147"
+    },
+    {
+      "id": "90110",
+      "name": "Updated Role 1767402462161"
+    },
+    {
+      "id": "90112",
+      "name": "Custom Permissions 1767402462229"
+    },
+    {
+      "id": "90113",
+      "name": "Front Desk 1767403359492"
+    },
+    {
+      "id": "90114",
+      "name": "Updated Role 1767403359505"
+    },
+    {
+      "id": "90116",
+      "name": "Custom Permissions 1767403359567"
+    },
+    {
+      "id": "90117",
+      "name": "Front Desk 1767404308575"
+    },
+    {
+      "id": "90118",
+      "name": "Updated Role 1767404308591"
+    },
+    {
+      "id": "90120",
+      "name": "Custom Permissions 1767404308659"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\n1\tAdmin\n2\tUser\n90005\tFront Desk 1767383779948\n90006\tUpdated Role 1767383779967\n90008\tCustom Permissions 1767383780030\n90009\tFront Desk 1767385051672\n90010\tUpdated Role 1767385051685\n90012\tCustom Permissions 1767385051742\n90013\tFront Desk 1767385837565\n90014\tUpdated Role 1767385837578\n90016\tCustom Permissions 1767385837636\n90017\tFront Desk 1767386849792\n90018\tUpdated Role 1767386849807\n90020\tCustom Permissions 1767386849868\n90021\tFront Desk 1767387664491\n90022\tUpdated Role 1767387664504\n90024\tCustom Permissions 1767387664557\n90025\tFront Desk 1767390788891\n90026\tUpdated Role 1767390788903\n90028\tCustom Permissions 1767390788959\n90029\tFront Desk 1767391006957\n90030\tUpdated Role 1767391006972\n90032\tCustom Permissions 1767391007030\n90033\tFront Desk 1767391254138\n90034\tUpdated Role 1767391254151\n90036\tCustom Permissions 1767391254225\n90037\tFront Desk 1767391932543\n90038\tUpdated Role 1767391932562\n90040\tCustom Permissions 1767391932679\n90041\tFront Desk 1767394754091\n90042\tUpdated Role 1767394754104\n90044\tCustom Permissions 1767394754163\n90045\tFront Desk 1767395282852\n90046\tUpdated Role 1767395282874\n90048\tCustom Permissions 1767395282934\n90049\tFront Desk 1767395619827\n90050\tUpdated Role 1767395619841\n90052\tCustom Permissions 1767395619907\n90053\tFront Desk 1767395947924\n90054\tUpdated Role 1767395947937\n90056\tCustom Permissions 1767395947991\n90057\tFront Desk 1767396854934\n90058\tUpdated Role 1767396854947\n90060\tCustom Permissions 1767396854997\n90061\tFront Desk 1767396955613\n90062\tUpdated Role 1767396955630\n90064\tCustom Permissions 1767396955707\n90065\tFront Desk 1767398131098\n90066\tUpdated Role 1767398131110\n90068\tCustom Permissions 1767398131175\n90069\tFront Desk 1767398473347\n90070\tUpdated Role 1767398473360\n90072\tCustom Permissions 1767398473427\n90073\tFront Desk 1767399052472\n90074\tUpdated Role 1767399052486\n90076\tCustom Permissions 1767399052544\n90077\tFront Desk 1767399412199\n90078\tUpdated Role 1767399412214\n90080\tCustom Permissions 1767399412281\n90081\tFront Desk 1767399846146\n90082\tUpdated Role 1767399846169\n90084\tCustom Permissions 1767399846271\n90085\tFront Desk 1767400029726\n90086\tUpdated Role 1767400029739\n90088\tCustom Permissions 1767400029810\n90089\tFront Desk 1767400563290\n90090\tUpdated Role 1767400563348\n90092\tCustom Permissions 1767400563571\n90093\tFront Desk 1767401117827\n90094\tUpdated Role 1767401117841\n90096\tCustom Permissions 1767401117908\n90097\tFront Desk 1767401601109\n90098\tUpdated Role 1767401601122\n90100\tCustom Permissions 1767401601181\n90101\tFront Desk 1767401810862\n90102\tUpdated Role 1767401810876\n90104\tCustom Permissions 1767401810936\n90105\tFront Desk 1767402114262\n90106\tUpdated Role 1767402114284\n90108\tCustom Permissions 1767402114367\n90109\tFront Desk 1767402462147\n90110\tUpdated Role 1767402462161\n90112\tCustom Permissions 1767402462229\n90113\tFront Desk 1767403359492\n90114\tUpdated Role 1767403359505\n90116\tCustom Permissions 1767403359567\n90117\tFront Desk 1767404308575\n90118\tUpdated Role 1767404308591\n90120\tCustom Permissions 1767404308659\n",
+  "stderr": "",
+  "execution_time_ms": 79
+}

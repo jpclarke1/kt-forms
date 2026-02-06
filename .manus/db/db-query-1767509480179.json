@@ -1,0 +1,38 @@
+{
+  "query": "SELECT id, patientId, status, completedAt, flagged FROM patient_form_sessions WHERE status = 'completed' ORDER BY completedAt DESC LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, patientId, status, completedAt, flagged FROM patient_form_sessions WHERE status = 'completed' ORDER BY completedAt DESC LIMIT 10;",
+  "rows": [
+    {
+      "id": "180002",
+      "patientId": "1",
+      "status": "completed",
+      "completedAt": "2026-01-04 06:40:56",
+      "flagged": "0"
+    },
+    {
+      "id": "90004",
+      "patientId": "1",
+      "status": "completed",
+      "completedAt": "2026-01-02 14:50:43",
+      "flagged": "0"
+    },
+    {
+      "id": "60002",
+      "patientId": "1",
+      "status": "completed",
+      "completedAt": "2026-01-02 14:41:14",
+      "flagged": "0"
+    },
+    {
+      "id": "30003",
+      "patientId": "1",
+      "status": "completed",
+      "completedAt": "2026-01-01 00:40:24",
+      "flagged": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientId\tstatus\tcompletedAt\tflagged\n180002\t1\tcompleted\t2026-01-04 06:40:56\t0\n90004\t1\tcompleted\t2026-01-02 14:50:43\t0\n60002\t1\tcompleted\t2026-01-02 14:41:14\t0\n30003\t1\tcompleted\t2026-01-01 00:40:24\t0\n",
+  "stderr": "",
+  "execution_time_ms": 66
+}

@@ -1,0 +1,17 @@
+{
+  "query": "SELECT id, accessToken, patientId, documentGroupId, status FROM patient_form_sessions LIMIT 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, accessToken, patientId, documentGroupId, status FROM patient_form_sessions LIMIT 1;",
+  "rows": [
+    {
+      "id": "1",
+      "accessToken": "8924f5231eda5e6bbf22b907457d861a6bc19833e8a7ca5237777488b713803b",
+      "patientId": "1",
+      "documentGroupId": "1",
+      "status": "pending"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\taccessToken\tpatientId\tdocumentGroupId\tstatus\n1\t8924f5231eda5e6bbf22b907457d861a6bc19833e8a7ca5237777488b713803b\t1\t1\tpending\n",
+  "stderr": "",
+  "execution_time_ms": 50
+}

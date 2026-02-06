@@ -1,0 +1,45 @@
+{
+  "query": "SELECT * FROM session_document_groups LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT * FROM session_document_groups LIMIT 5;",
+  "rows": [
+    {
+      "id": "1",
+      "sessionId": "1",
+      "documentGroupId": "1",
+      "addedBy": "NULL",
+      "addedAt": "2026-01-03 18:28:28"
+    },
+    {
+      "id": "2",
+      "sessionId": "2",
+      "documentGroupId": "8",
+      "addedBy": "NULL",
+      "addedAt": "2026-01-03 18:28:28"
+    },
+    {
+      "id": "3",
+      "sessionId": "3",
+      "documentGroupId": "8",
+      "addedBy": "NULL",
+      "addedAt": "2026-01-03 18:28:28"
+    },
+    {
+      "id": "4",
+      "sessionId": "30001",
+      "documentGroupId": "8",
+      "addedBy": "NULL",
+      "addedAt": "2026-01-03 18:28:28"
+    },
+    {
+      "id": "5",
+      "sessionId": "30002",
+      "documentGroupId": "1",
+      "addedBy": "NULL",
+      "addedAt": "2026-01-03 18:28:28"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tsessionId\tdocumentGroupId\taddedBy\taddedAt\n1\t1\t1\tNULL\t2026-01-03 18:28:28\n2\t2\t8\tNULL\t2026-01-03 18:28:28\n3\t3\t8\tNULL\t2026-01-03 18:28:28\n4\t30001\t8\tNULL\t2026-01-03 18:28:28\n5\t30002\t1\tNULL\t2026-01-03 18:28:28\n",
+  "stderr": "",
+  "execution_time_ms": 51
+}

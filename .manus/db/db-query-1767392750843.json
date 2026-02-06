@@ -1,0 +1,16 @@
+{
+  "query": "SELECT id, firstName, lastName, dateOfBirth FROM patients WHERE id = 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, firstName, lastName, dateOfBirth FROM patients WHERE id = 1;",
+  "rows": [
+    {
+      "id": "1",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST",
+      "dateOfBirth": "2001-08-23"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tfirstName\tlastName\tdateOfBirth\n1\tJoshua\tClarke TEST TEST\t2001-08-23\n",
+  "stderr": "",
+  "execution_time_ms": 78
+}

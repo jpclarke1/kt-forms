@@ -1,0 +1,70 @@
+{
+  "query": "SELECT * FROM patient_form_responses;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT * FROM patient_form_responses;",
+  "rows": [
+    {
+      "id": "1",
+      "sessionId": "60002",
+      "documentId": "1",
+      "fieldId": "1",
+      "fieldValue": "test",
+      "signatureData": "NULL",
+      "createdAt": "2026-01-01 23:15:25",
+      "updatedAt": "2026-01-01 23:15:25"
+    },
+    {
+      "id": "2",
+      "sessionId": "60002",
+      "documentId": "7",
+      "fieldId": "25",
+      "fieldValue": "2001-12-21",
+      "signatureData": "NULL",
+      "createdAt": "2026-01-01 23:15:25",
+      "updatedAt": "2026-01-01 23:15:25"
+    },
+    {
+      "id": "30001",
+      "sessionId": "60002",
+      "documentId": "120044",
+      "fieldId": "121219",
+      "fieldValue": "Test Name",
+      "signatureData": "NULL",
+      "createdAt": "2026-01-02 14:41:14",
+      "updatedAt": "2026-01-02 14:41:14"
+    },
+    {
+      "id": "30002",
+      "sessionId": "60002",
+      "documentId": "120044",
+      "fieldId": "121220",
+      "fieldValue": "Test Email",
+      "signatureData": "NULL",
+      "createdAt": "2026-01-02 14:41:14",
+      "updatedAt": "2026-01-02 14:41:14"
+    },
+    {
+      "id": "30003",
+      "sessionId": "60002",
+      "documentId": "120042",
+      "fieldId": "121215",
+      "fieldValue": "Test Consent",
+      "signatureData": "NULL",
+      "createdAt": "2026-01-02 14:41:14",
+      "updatedAt": "2026-01-02 14:41:14"
+    },
+    {
+      "id": "30004",
+      "sessionId": "60002",
+      "documentId": "120042",
+      "fieldId": "121216",
+      "fieldValue": "Test Agreement",
+      "signatureData": "NULL",
+      "createdAt": "2026-01-02 14:41:14",
+      "updatedAt": "2026-01-02 14:41:14"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tsessionId\tdocumentId\tfieldId\tfieldValue\tsignatureData\tcreatedAt\tupdatedAt\n1\t60002\t1\t1\ttest\tNULL\t2026-01-01 23:15:25\t2026-01-01 23:15:25\n2\t60002\t7\t25\t2001-12-21\tNULL\t2026-01-01 23:15:25\t2026-01-01 23:15:25\n30001\t60002\t120044\t121219\tTest Name\tNULL\t2026-01-02 14:41:14\t2026-01-02 14:41:14\n30002\t60002\t120044\t121220\tTest Email\tNULL\t2026-01-02 14:41:14\t2026-01-02 14:41:14\n30003\t60002\t120042\t121215\tTest Consent\tNULL\t2026-01-02 14:41:14\t2026-01-02 14:41:14\n30004\t60002\t120042\t121216\tTest Agreement\tNULL\t2026-01-02 14:41:14\t2026-01-02 14:41:14\n",
+  "stderr": "",
+  "execution_time_ms": 48
+}

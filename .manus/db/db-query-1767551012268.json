@@ -1,0 +1,40 @@
+{
+  "query": "SELECT id, accessToken, status, patientId FROM patient_form_sessions ORDER BY createdAt DESC LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, accessToken, status, patientId FROM patient_form_sessions ORDER BY createdAt DESC LIMIT 5;",
+  "rows": [
+    {
+      "id": "210004",
+      "accessToken": "f3c6eb84a38141808399daa8ecff602de17f64733e59435fb332a2b214a8e7e0",
+      "status": "pending",
+      "patientId": "30001"
+    },
+    {
+      "id": "210003",
+      "accessToken": "355a93b09aba415581925cbc8d36be7ecf01bdf396c64b6c94fd80993a3fc1de",
+      "status": "in_progress",
+      "patientId": "1"
+    },
+    {
+      "id": "210002",
+      "accessToken": "324195f380f347a1803f072b91fa36effb65745c90554412a0478a54cd8dbe0d",
+      "status": "pending",
+      "patientId": "1"
+    },
+    {
+      "id": "210001",
+      "accessToken": "c41e7ececf894a058d187027b2122e66b1105d513d274ab9acfde02eb25fdeb9",
+      "status": "pending",
+      "patientId": "30001"
+    },
+    {
+      "id": "180003",
+      "accessToken": "5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9",
+      "status": "in_progress",
+      "patientId": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\taccessToken\tstatus\tpatientId\n210004\tf3c6eb84a38141808399daa8ecff602de17f64733e59435fb332a2b214a8e7e0\tpending\t30001\n210003\t355a93b09aba415581925cbc8d36be7ecf01bdf396c64b6c94fd80993a3fc1de\tin_progress\t1\n210002\t324195f380f347a1803f072b91fa36effb65745c90554412a0478a54cd8dbe0d\tpending\t1\n210001\tc41e7ececf894a058d187027b2122e66b1105d513d274ab9acfde02eb25fdeb9\tpending\t30001\n180003\t5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9\tin_progress\t1\n",
+  "stderr": "",
+  "execution_time_ms": 59
+}

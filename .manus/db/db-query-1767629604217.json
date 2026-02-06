@@ -1,0 +1,110 @@
+{
+  "query": "SELECT pfs.id, pfs.accessToken, pfs.status, pfs.createdAt, a.appointmentDate, a.visitType, \n       dg.name as documentGroupName, dg.isConsent\nFROM patient_form_sessions pfs\nLEFT JOIN appointments a ON pfs.appointmentId = a.id\nLEFT JOIN session_document_groups sdg ON sdg.sessionId = pfs.id\nLEFT JOIN document_groups dg ON sdg.documentGroupId = dg.id\nWHERE pfs.patientId = 1\nORDER BY pfs.createdAt DESC\nLIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT pfs.id, pfs.accessToken, pfs.status, pfs.createdAt, a.appointmentDate, a.visitType, \n       dg.name as documentGroupName, dg.isConsent\nFROM patient_form_sessions pfs\nLEFT JOIN appointments a ON pfs.appointmentId = a.id\nLEFT JOIN session_document_groups sdg ON sdg.sessionId = pfs.id\nLEFT JOIN document_groups dg ON sdg.documentGroupId = dg.id\nWHERE pfs.patientId = 1\nORDER BY pfs.createdAt DESC\nLIMIT 10;",
+  "rows": [
+    {
+      "id": "270002",
+      "accessToken": "4c522c74e4644d2cb2338bd627ae75950ff0b2e1bc5c4359a005963e2dc28e65",
+      "status": "in_progress",
+      "createdAt": "2026-01-05 16:02:33",
+      "appointmentDate": "2026-01-06 20:00:00",
+      "visitType": "sick_visit",
+      "documentGroupName": "NULL",
+      "isConsent": "NULL"
+    },
+    {
+      "id": "210003",
+      "accessToken": "355a93b09aba415581925cbc8d36be7ecf01bdf396c64b6c94fd80993a3fc1de",
+      "status": "in_progress",
+      "createdAt": "2026-01-04 17:51:23",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroupName": "Shot Visit",
+      "isConsent": "0"
+    },
+    {
+      "id": "210002",
+      "accessToken": "324195f380f347a1803f072b91fa36effb65745c90554412a0478a54cd8dbe0d",
+      "status": "pending",
+      "createdAt": "2026-01-04 17:48:33",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroupName": "Shot Visit",
+      "isConsent": "0"
+    },
+    {
+      "id": "180003",
+      "accessToken": "5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9",
+      "status": "in_progress",
+      "createdAt": "2026-01-04 06:42:49",
+      "appointmentDate": "2026-01-07 20:00:00",
+      "visitType": "shot_visit",
+      "documentGroupName": "Adult Consents",
+      "isConsent": "1"
+    },
+    {
+      "id": "180002",
+      "accessToken": "47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802",
+      "status": "completed",
+      "createdAt": "2026-01-04 03:14:37",
+      "appointmentDate": "2026-01-05 08:00:00",
+      "visitType": "shot_visit",
+      "documentGroupName": "Adult Consents",
+      "isConsent": "1"
+    },
+    {
+      "id": "90004",
+      "accessToken": "41ba11eca1d7ebd25eed8c0cefe5850e17894680ccf79cd34a4e5fc2005c723a",
+      "status": "completed",
+      "createdAt": "2026-01-02 14:50:22",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroupName": "test",
+      "isConsent": "0"
+    },
+    {
+      "id": "90003",
+      "accessToken": "d2444e6f6c25f3ff12a95fdb6b223296a21a89ba8133b28a4943434ce3bee69c",
+      "status": "pending",
+      "createdAt": "2026-01-02 14:35:41",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroupName": "Updated Test Document Group",
+      "isConsent": "0"
+    },
+    {
+      "id": "90002",
+      "accessToken": "f31af1b511ded3ca23e60073c932fada61c42b5f4ff220c0035f3e05e844c13f",
+      "status": "pending",
+      "createdAt": "2026-01-02 14:29:59",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroupName": "test",
+      "isConsent": "0"
+    },
+    {
+      "id": "90001",
+      "accessToken": "46b6a9e7218bcfac3c8ea7c77dbad50c71ff34d64cf5d4f78ff53a531947b6b0",
+      "status": "in_progress",
+      "createdAt": "2026-01-02 14:16:14",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroupName": "test",
+      "isConsent": "0"
+    },
+    {
+      "id": "60003",
+      "accessToken": "faf788ce779cda8ee4c376f131461c7df96699205019dc39aaf8a56edfb9dbe4",
+      "status": "in_progress",
+      "createdAt": "2026-01-01 23:42:37",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroupName": "test",
+      "isConsent": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\taccessToken\tstatus\tcreatedAt\tappointmentDate\tvisitType\tdocumentGroupName\tisConsent\n270002\t4c522c74e4644d2cb2338bd627ae75950ff0b2e1bc5c4359a005963e2dc28e65\tin_progress\t2026-01-05 16:02:33\t2026-01-06 20:00:00\tsick_visit\tNULL\tNULL\n210003\t355a93b09aba415581925cbc8d36be7ecf01bdf396c64b6c94fd80993a3fc1de\tin_progress\t2026-01-04 17:51:23\tNULL\tNULL\tShot Visit\t0\n210002\t324195f380f347a1803f072b91fa36effb65745c90554412a0478a54cd8dbe0d\tpending\t2026-01-04 17:48:33\tNULL\tNULL\tShot Visit\t0\n180003\t5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9\tin_progress\t2026-01-04 06:42:49\t2026-01-07 20:00:00\tshot_visit\tAdult Consents\t1\n180002\t47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802\tcompleted\t2026-01-04 03:14:37\t2026-01-05 08:00:00\tshot_visit\tAdult Consents\t1\n90004\t41ba11eca1d7ebd25eed8c0cefe5850e17894680ccf79cd34a4e5fc2005c723a\tcompleted\t2026-01-02 14:50:22\tNULL\tNULL\ttest\t0\n90003\td2444e6f6c25f3ff12a95fdb6b223296a21a89ba8133b28a4943434ce3bee69c\tpending\t2026-01-02 14:35:41\tNULL\tNULL\tUpdated Test Document Group\t0\n90002\tf31af1b511ded3ca23e60073c932fada61c42b5f4ff220c0035f3e05e844c13f\tpending\t2026-01-02 14:29:59\tNULL\tNULL\ttest\t0\n90001\t46b6a9e7218bcfac3c8ea7c77dbad50c71ff34d64cf5d4f78ff53a531947b6b0\tin_progress\t2026-01-02 14:16:14\tNULL\tNULL\ttest\t0\n60003\tfaf788ce779cda8ee4c376f131461c7df96699205019dc39aaf8a56edfb9dbe4\tin_progress\t2026-01-01 23:42:37\tNULL\tNULL\ttest\t0\n",
+  "stderr": "",
+  "execution_time_ms": 110
+}

@@ -1,0 +1,14 @@
+{
+  "query": "SELECT accessToken, status FROM patient_form_sessions WHERE status != 'completed' ORDER BY createdAt DESC LIMIT 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT accessToken, status FROM patient_form_sessions WHERE status != 'completed' ORDER BY createdAt DESC LIMIT 1;",
+  "rows": [
+    {
+      "accessToken": "f3c6eb84a38141808399daa8ecff602de17f64733e59435fb332a2b214a8e7e0",
+      "status": "pending"
+    }
+  ],
+  "messages": [],
+  "stdout": "accessToken\tstatus\nf3c6eb84a38141808399daa8ecff602de17f64733e59435fb332a2b214a8e7e0\tpending\n",
+  "stderr": "",
+  "execution_time_ms": 66
+}

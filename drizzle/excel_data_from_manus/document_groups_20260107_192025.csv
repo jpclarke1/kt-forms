@@ -1,0 +1,4 @@
+id,name,description,language,isActive,createdBy,createdAt,updatedAt,isConsent,ageGroup
+240012,Adult Consents,,en,1,1,2026-01-03 20:55:42,2026-01-03 20:55:42,1,adult
+240018,Pediatric Consents,,en,1,1,2026-01-03 21:20:25,2026-01-03 21:20:25,1,pediatric
+240019,Shot Visit,,en,1,1,2026-01-03 21:36:40,2026-01-03 21:36:40,0,all

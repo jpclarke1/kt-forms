@@ -1,0 +1,16 @@
+{
+  "query": "SELECT id FROM roles WHERE LOWER(name) = 'admin';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id FROM roles WHERE LOWER(name) = 'admin';",
+  "rows": [
+    {
+      "id": "90123"
+    },
+    {
+      "id": "90121"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\n90123\n90121\n",
+  "stderr": "",
+  "execution_time_ms": 70
+}

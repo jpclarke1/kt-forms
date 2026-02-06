@@ -1,0 +1,8 @@
+{
+  "query": "SELECT pfs.id, pfs.patient_id, pfs.status, pfs.created_at, pfs.completed_at, p.first_name, p.last_name \nFROM patient_form_sessions pfs \nJOIN patients p ON pfs.patient_id = p.id \nORDER BY pfs.created_at DESC \nLIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT pfs.id, pfs.patient_id, pfs.status, pfs.created_at, pfs.completed_at, p.first_name, p.last_name \nFROM patient_form_sessions pfs \nJOIN patients p ON pfs.patient_id = p.id \nORDER BY pfs.created_at DESC \nLIMIT 20;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'pfs.patient_id' in 'on clause'"
+  ]
+}

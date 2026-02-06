@@ -1,0 +1,8 @@
+{
+  "query": "\nINSERT INTO patients (first_name, last_name, date_of_birth, preferred_language, created_at, updated_at) VALUES\n('Emma', 'Rodriguez', '2018-03-15', 'es', NOW(), NOW()),\n('Liam', 'Johnson', '2020-07-22', 'en', NOW(), NOW()),\n('Sofia', 'Martinez', '2019-11-08', 'es', NOW(), NOW()),\n('Noah', 'Williams', '2021-01-30', 'en', NOW(), NOW()),\n('Olivia', 'Garcia', '2017-05-12', 'en', NOW(), NOW()),\n('Mason', 'Brown', '2022-09-05', 'en', NOW(), NOW()),\n('Isabella', 'Lopez', '2016-12-20', 'es', NOW(), NOW()),\n('Ethan', 'Davis', '2019-04-18', 'en', NOW(), NOW());\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute \nINSERT INTO patients (first_name, last_name, date_of_birth, preferred_language, created_at, updated_at) VALUES\n('Emma', 'Rodriguez', '2018-03-15', 'es', NOW(), NOW()),\n('Liam', 'Johnson', '2020-07-22', 'en', NOW(), NOW()),\n('Sofia', 'Martinez', '2019-11-08', 'es', NOW(), NOW()),\n('Noah', 'Williams', '2021-01-30', 'en', NOW(), NOW()),\n('Olivia', 'Garcia', '2017-05-12', 'en', NOW(), NOW()),\n('Mason', 'Brown', '2022-09-05', 'en', NOW(), NOW()),\n('Isabella', 'Lopez', '2016-12-20', 'es', NOW(), NOW()),\n('Ethan', 'Davis', '2019-04-18', 'en', NOW(), NOW());\n",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 2: Unknown column 'first_name' in 'field list'"
+  ]
+}

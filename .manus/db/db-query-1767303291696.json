@@ -1,0 +1,20 @@
+{
+  "query": "SELECT * FROM invite_links ORDER BY id DESC LIMIT 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT * FROM invite_links ORDER BY id DESC LIMIT 1;",
+  "rows": [
+    {
+      "id": "60013",
+      "token": "7fde066aca2f4c7aa6dc724c0ce22643260f70b3bdd7480a",
+      "createdById": "1",
+      "roleId": "NULL",
+      "expiresAt": "2026-01-02 21:33:47",
+      "usedAt": "NULL",
+      "usedById": "NULL",
+      "createdAt": "2026-01-01 21:33:46"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttoken\tcreatedById\troleId\texpiresAt\tusedAt\tusedById\tcreatedAt\n60013\t7fde066aca2f4c7aa6dc724c0ce22643260f70b3bdd7480a\t1\tNULL\t2026-01-02 21:33:47\tNULL\tNULL\t2026-01-01 21:33:46\n",
+  "stderr": "",
+  "execution_time_ms": 172
+}

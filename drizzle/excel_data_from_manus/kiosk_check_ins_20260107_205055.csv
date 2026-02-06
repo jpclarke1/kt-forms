@@ -1,0 +1,2 @@
+id,kioskSessionId,patientId,appointmentId,formSessionId,checkInMethod,phoneNumberUsed,contactId,status,checkedInAt,completedAt
+1,2,1,240005,330002,kiosk_forms,,,forms_completed,2026-01-06 21:56:44,2026-01-06 21:56:59

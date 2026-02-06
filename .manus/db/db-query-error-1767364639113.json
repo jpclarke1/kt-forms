@@ -1,0 +1,8 @@
+{
+  "query": "SELECT * FROM patient_form_sessions WHERE session_token LIKE '%d2444e6f6c25f3ff12a95fdb6b223296a21a89ba8133b28a494%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT * FROM patient_form_sessions WHERE session_token LIKE '%d2444e6f6c25f3ff12a95fdb6b223296a21a89ba8133b28a494%';",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'session_token' in 'where clause'"
+  ]
+}

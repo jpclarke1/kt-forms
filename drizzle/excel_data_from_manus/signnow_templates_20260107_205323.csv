@@ -1,0 +1,47 @@
+id,templateId,templateName,formType,language,visitTypes,isActive,createdAt,updatedAt
+1,a906801d5e6942bdb24a4170d3956cad8523ed63,Vaccine Screening Checklist ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:19,2025-12-31 18:07:19
+2,88bc8d09185c44488dc51f57e935829a1d16364a,Pediatric TB Risk Assessment ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+3,e82b94f1266d48d1b617d17c15be1794cb7c1d02,ASQ 48 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+6,203f5494f30e499da29aa1eca4206fa0d7422045,ASQ 36 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+11,6d22bc2bfa004364979611b45ae27c0f13e5a9d2,ASQ 30 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+14,824a76e191454f69a5c12ace199166e76042e2e6,M-CHAT Form ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+16,4e9b826391944295a7018cea2009e5a073b5ee8e,ASQ 24 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+19,df867ed11b23416d825db4e66c21aaa511f62c78,ASQ 18 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+23,68eaa18ac0e447039208537f3c95508aab603fe1,ASQ 12 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+25,53440ee7e80047c1b7ca28d34ee750247de06780,DHEC ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+27,f07aff4b8fd24ad19fb3c52c9d8a0b4068ae69e8,ASQ 9 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+31,f28eb434b90c41beabb6c47efb6cbf882f5a7984,ASQ 6 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+33,1fa4c9a4d56349bc8d439d09d33db4740eea4948,EPDS Form ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:37,2025-12-31 18:07:37
+36,feba90a171574e49a31401911c8949602016c11a,ASQ 4 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+39,03ef4067340949deac3c8d13ec4158e86b13b10a,ASQ 2 Month Questionnaire ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+59,47dbd88886cd46ccbaa1cb69e1fd06334a45bbdc,CRAFFT ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+60,e04c937d612949919dd19ab5c39abcfdcc7cb159,Pediatric Sudden Cardiac Death Risk ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+62,dc6d14d39e44401fb1df620168e59800dc754ebf,Adult TB Risk Assessment ES,screening,es,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+63,c399aae14e6c46c5810ffb9299d32e710337ab7a,ASQ - 12 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+64,7b1a0373c3004528bbec2835f321adbc4428bb65,Vaccine_Screening_Checklist,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+65,31551eceb8434bc3be7f262b650da66579bc3e4b,DHEC,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+66,c59b330797aa498ea3efac18dbed7265216876ad,Pediatic TB Risk Assessment,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+71,dfb0c983c7884724aafb9958d9efe6f0a1bc4099,ASQ - 18 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+73,f117e9647ed04d74a885122e55b7b6e2d50f5a3d,M-CHAT_Form,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+75,191ea75cf3c947b0a6a97ef2fca7eb918c606ec7,EPDS_Form,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+78,a9ca4d9b31504bf0be9121efb2c47718ca32e7b9,AUTHORIZATION FOR RELEASE OF PROTECTED HEALTH INFORMATION,consent,en,"[""well_visit"", ""sick_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+79,e8e87438df7c4cc8b439ea6d30654e65fbb9b1f3,CONSENT FOR ELECTRONIC COMMUNICATION OF MEDICAL INFORMATION,consent,en,"[""well_visit"", ""sick_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+80,b0ec4832b39b4b3eba23cee2c8561880f66df593,CONSENT TO USE TELEMEDICINE,consent,en,"[""well_visit"", ""sick_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+81,4b94dd9db1814d5987311ea24b772885f9218b73,NOTICE OF PRIVACY PRACTICES,consent,en,"[""well_visit"", ""sick_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+82,6ddda9fb53bd4ece841f4398b3c961529428c054,Patient Information Form,intake,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+87,a115bb2eabfc47c6885f6ca3a7706a51c8960601,ASQ - 9 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+96,a74bba005bc846628859606354799d690015cedd,ASQ - 30 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+101,ed75cab459984d698996a7e61083630e74b4a3cf,ASQ - 4 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+102,1c848c9f448c46bcb092e166c537505cd0da7314,ASQ - 48 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+103,b768558b13974a74aac122de5ec2c82a4a5b3126,ASQ - 36 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+104,b9516376ae7a42e4ad875547c6fba9ffe038d2a6,ASQ - 24 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+105,ed6bd05af26e4b2ea8f9cf70ddc3b67d667dfe2e,ASQ - 16 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+107,23de30ce5120405cba1b7b4d2a8f47da6dce9167,ASQ - 8 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+108,c7cdc9060e4d4af7aa40388629061998cc778681,ASQ - 6 Month Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+109,68926925a00149159cdb0c9421beed71380f2e87,ASQ_2_Month_Questionnaire,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+110,23874f3371144921a5c5c4bf8d50d5588128b5ab,Youth Nutrition Activity Assessment,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+111,8fe9b5a042c44e1f8c2586b9e65c56df0f314686,Adult TB Risk Assessment,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+113,fbc9278ce5764b6c907128d423ec8188aa50bfac,Pediatric Sudden Cardiac Death Risk,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+114,d6a010b365684808b301ade6ccaa2ed6ce727fb5,CRAFFT,screening,en,"[""well_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+121,21310c48bf054ac9ad1cdef76896861f6dedd23b,CONSENT TO TREAT A MINOR,consent,en,"[""well_visit"", ""sick_visit""]",1,2025-12-31 18:07:38,2025-12-31 18:07:38
+140,c577014b35294ae897df3116d871c686a8845072,California Adult TB Risk Assessment,screening,en,"[""well_visit""]",1,2025-12-31 18:07:39,2025-12-31 18:07:39

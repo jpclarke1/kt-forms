@@ -1,0 +1,24 @@
+id,code,name,description,category,createdAt
+1,settings.view,View Settings,Access settings page,settings,2026-01-01 17:42:16
+2,settings.edit,Edit Settings,Modify system settings,settings,2026-01-01 17:42:16
+3,settings.visit_types,Manage Visit Types,"Add, edit, delete visit types",settings,2026-01-01 17:42:16
+4,settings.locations,Manage Locations,"Add, edit, delete locations",settings,2026-01-01 17:42:16
+5,documents.view,View Documents,View document list,documents,2026-01-01 17:42:16
+6,documents.upload,Upload Documents,Upload new documents,documents,2026-01-01 17:42:16
+7,documents.edit,Edit Documents,Edit document mappings,documents,2026-01-01 17:42:16
+8,documents.delete,Delete Documents,Delete documents,documents,2026-01-01 17:42:16
+9,form_packets.view,View Form Packets,View form packet list,form_packets,2026-01-01 17:42:16
+10,form_packets.create,Create Form Packets,Create new form packets,form_packets,2026-01-01 17:42:16
+11,form_packets.edit,Edit Form Packets,Edit form packets,form_packets,2026-01-01 17:42:16
+12,form_packets.delete,Delete Form Packets,Delete form packets,form_packets,2026-01-01 17:42:16
+13,patients.view,View Patients,View patient list and details,patients,2026-01-01 17:42:16
+14,patients.create,Create Patients,Add new patients,patients,2026-01-01 17:42:16
+15,patients.edit,Edit Patients,Edit patient information,patients,2026-01-01 17:42:16
+16,patients.delete,Delete Patients,Delete or archive patients,patients,2026-01-01 17:42:16
+17,forms.view,View Forms,View sent forms and status,forms,2026-01-01 17:42:16
+18,forms.send,Send Forms,Send forms to patients,forms,2026-01-01 17:42:16
+19,forms.flag,Flag Forms,Flag/unflag forms,forms,2026-01-01 17:42:16
+20,users.view,View Users,View user list,users,2026-01-01 17:42:16
+21,users.manage,Manage Users,Change user roles and status,users,2026-01-01 17:42:16
+22,roles.manage,Manage Roles,"Create, edit, delete roles and permissions",users,2026-01-01 17:42:16
+23,notifications.view,View Notifications,View system notifications,notifications,2026-01-01 17:42:16

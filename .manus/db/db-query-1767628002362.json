@@ -1,0 +1,40 @@
+{
+  "query": "SELECT \n  a.id as appointment_id,\n  a.patientId,\n  a.visitType,\n  a.appointmentDate,\n  a.formSessionId,\n  a.status,\n  pfs.id as linked_session_id,\n  pfs.status as session_status\nFROM appointments a\nLEFT JOIN patient_form_sessions pfs ON a.formSessionId = pfs.id\nWHERE a.visitType = 'shot_visit'\nORDER BY a.appointmentDate DESC\nLIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT \n  a.id as appointment_id,\n  a.patientId,\n  a.visitType,\n  a.appointmentDate,\n  a.formSessionId,\n  a.status,\n  pfs.id as linked_session_id,\n  pfs.status as session_status\nFROM appointments a\nLEFT JOIN patient_form_sessions pfs ON a.formSessionId = pfs.id\nWHERE a.visitType = 'shot_visit'\nORDER BY a.appointmentDate DESC\nLIMIT 10;",
+  "rows": [
+    {
+      "appointment_id": "90002",
+      "patientId": "1",
+      "visitType": "shot_visit",
+      "appointmentDate": "2026-05-03 07:00:00",
+      "formSessionId": "NULL",
+      "status": "scheduled",
+      "linked_session_id": "NULL",
+      "session_status": "NULL"
+    },
+    {
+      "appointment_id": "90008",
+      "patientId": "1",
+      "visitType": "shot_visit",
+      "appointmentDate": "2026-01-07 20:00:00",
+      "formSessionId": "180003",
+      "status": "scheduled",
+      "linked_session_id": "180003",
+      "session_status": "in_progress"
+    },
+    {
+      "appointment_id": "90007",
+      "patientId": "1",
+      "visitType": "shot_visit",
+      "appointmentDate": "2026-01-05 08:00:00",
+      "formSessionId": "180002",
+      "status": "scheduled",
+      "linked_session_id": "180002",
+      "session_status": "completed"
+    }
+  ],
+  "messages": [],
+  "stdout": "appointment_id\tpatientId\tvisitType\tappointmentDate\tformSessionId\tstatus\tlinked_session_id\tsession_status\n90002\t1\tshot_visit\t2026-05-03 07:00:00\tNULL\tscheduled\tNULL\tNULL\n90008\t1\tshot_visit\t2026-01-07 20:00:00\t180003\tscheduled\t180003\tin_progress\n90007\t1\tshot_visit\t2026-01-05 08:00:00\t180002\tscheduled\t180002\tcompleted\n",
+  "stderr": "",
+  "execution_time_ms": 69
+}

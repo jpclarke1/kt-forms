@@ -1,0 +1,148 @@
+{
+  "query": "SELECT id, code, name, category FROM permissions ORDER BY category, code;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, code, name, category FROM permissions ORDER BY category, code;",
+  "rows": [
+    {
+      "id": "8",
+      "code": "documents.delete",
+      "name": "Delete Documents",
+      "category": "documents"
+    },
+    {
+      "id": "7",
+      "code": "documents.edit",
+      "name": "Edit Documents",
+      "category": "documents"
+    },
+    {
+      "id": "6",
+      "code": "documents.upload",
+      "name": "Upload Documents",
+      "category": "documents"
+    },
+    {
+      "id": "5",
+      "code": "documents.view",
+      "name": "View Documents",
+      "category": "documents"
+    },
+    {
+      "id": "10",
+      "code": "form_packets.create",
+      "name": "Create Form Packets",
+      "category": "form_packets"
+    },
+    {
+      "id": "12",
+      "code": "form_packets.delete",
+      "name": "Delete Form Packets",
+      "category": "form_packets"
+    },
+    {
+      "id": "11",
+      "code": "form_packets.edit",
+      "name": "Edit Form Packets",
+      "category": "form_packets"
+    },
+    {
+      "id": "9",
+      "code": "form_packets.view",
+      "name": "View Form Packets",
+      "category": "form_packets"
+    },
+    {
+      "id": "19",
+      "code": "forms.flag",
+      "name": "Flag Forms",
+      "category": "forms"
+    },
+    {
+      "id": "18",
+      "code": "forms.send",
+      "name": "Send Forms",
+      "category": "forms"
+    },
+    {
+      "id": "17",
+      "code": "forms.view",
+      "name": "View Forms",
+      "category": "forms"
+    },
+    {
+      "id": "23",
+      "code": "notifications.view",
+      "name": "View Notifications",
+      "category": "notifications"
+    },
+    {
+      "id": "14",
+      "code": "patients.create",
+      "name": "Create Patients",
+      "category": "patients"
+    },
+    {
+      "id": "16",
+      "code": "patients.delete",
+      "name": "Delete Patients",
+      "category": "patients"
+    },
+    {
+      "id": "15",
+      "code": "patients.edit",
+      "name": "Edit Patients",
+      "category": "patients"
+    },
+    {
+      "id": "13",
+      "code": "patients.view",
+      "name": "View Patients",
+      "category": "patients"
+    },
+    {
+      "id": "2",
+      "code": "settings.edit",
+      "name": "Edit Settings",
+      "category": "settings"
+    },
+    {
+      "id": "4",
+      "code": "settings.locations",
+      "name": "Manage Locations",
+      "category": "settings"
+    },
+    {
+      "id": "1",
+      "code": "settings.view",
+      "name": "View Settings",
+      "category": "settings"
+    },
+    {
+      "id": "3",
+      "code": "settings.visit_types",
+      "name": "Manage Visit Types",
+      "category": "settings"
+    },
+    {
+      "id": "22",
+      "code": "roles.manage",
+      "name": "Manage Roles",
+      "category": "users"
+    },
+    {
+      "id": "21",
+      "code": "users.manage",
+      "name": "Manage Users",
+      "category": "users"
+    },
+    {
+      "id": "20",
+      "code": "users.view",
+      "name": "View Users",
+      "category": "users"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tcode\tname\tcategory\n8\tdocuments.delete\tDelete Documents\tdocuments\n7\tdocuments.edit\tEdit Documents\tdocuments\n6\tdocuments.upload\tUpload Documents\tdocuments\n5\tdocuments.view\tView Documents\tdocuments\n10\tform_packets.create\tCreate Form Packets\tform_packets\n12\tform_packets.delete\tDelete Form Packets\tform_packets\n11\tform_packets.edit\tEdit Form Packets\tform_packets\n9\tform_packets.view\tView Form Packets\tform_packets\n19\tforms.flag\tFlag Forms\tforms\n18\tforms.send\tSend Forms\tforms\n17\tforms.view\tView Forms\tforms\n23\tnotifications.view\tView Notifications\tnotifications\n14\tpatients.create\tCreate Patients\tpatients\n16\tpatients.delete\tDelete Patients\tpatients\n15\tpatients.edit\tEdit Patients\tpatients\n13\tpatients.view\tView Patients\tpatients\n2\tsettings.edit\tEdit Settings\tsettings\n4\tsettings.locations\tManage Locations\tsettings\n1\tsettings.view\tView Settings\tsettings\n3\tsettings.visit_types\tManage Visit Types\tsettings\n22\troles.manage\tManage Roles\tusers\n21\tusers.manage\tManage Users\tusers\n20\tusers.view\tView Users\tusers\n",
+  "stderr": "",
+  "execution_time_ms": 66
+}

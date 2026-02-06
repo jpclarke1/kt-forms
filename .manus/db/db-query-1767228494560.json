@@ -1,0 +1,55 @@
+{
+  "query": "SELECT id, firstName, lastName FROM patients LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, firstName, lastName FROM patients LIMIT 10;",
+  "rows": [
+    {
+      "id": "1",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST"
+    },
+    {
+      "id": "30001",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST"
+    },
+    {
+      "id": "30002",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST"
+    },
+    {
+      "id": "30003",
+      "firstName": "Sofia",
+      "lastName": "Martinez TEST"
+    },
+    {
+      "id": "30004",
+      "firstName": "Noah",
+      "lastName": "Williams TEST"
+    },
+    {
+      "id": "30005",
+      "firstName": "Olivia",
+      "lastName": "Garcia TEST"
+    },
+    {
+      "id": "30006",
+      "firstName": "Mason",
+      "lastName": "Brown TEST"
+    },
+    {
+      "id": "30007",
+      "firstName": "Isabella",
+      "lastName": "Lopez TEST"
+    },
+    {
+      "id": "30008",
+      "firstName": "Ethan",
+      "lastName": "Davis TEST"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tfirstName\tlastName\n1\tJoshua\tClarke TEST\n30001\tEmma\tRodriguez TEST\n30002\tLiam\tJohnson TEST\n30003\tSofia\tMartinez TEST\n30004\tNoah\tWilliams TEST\n30005\tOlivia\tGarcia TEST\n30006\tMason\tBrown TEST\n30007\tIsabella\tLopez TEST\n30008\tEthan\tDavis TEST\n",
+  "stderr": "",
+  "execution_time_ms": 59
+}

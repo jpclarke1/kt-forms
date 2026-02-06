@@ -1,0 +1,14 @@
+{
+  "query": "SELECT COUNT(*) as total, SUM(CASE WHEN LOWER(name) IN ('admin', 'user') THEN 1 ELSE 0 END) as expected FROM roles;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT COUNT(*) as total, SUM(CASE WHEN LOWER(name) IN ('admin', 'user') THEN 1 ELSE 0 END) as expected FROM roles;",
+  "rows": [
+    {
+      "total": "4",
+      "expected": "4"
+    }
+  ],
+  "messages": [],
+  "stdout": "total\texpected\n4\t4\n",
+  "stderr": "",
+  "execution_time_ms": 72
+}

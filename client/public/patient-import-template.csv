@@ -1,0 +1,4 @@
+patient_id,first_name,last_name,date_of_birth,gender,preferred_language,default_facility,contact_relationship,contact_phone,contact_email,secondary_relationship,secondary_phone,secondary_email
+10001,Emma,Johnson,2019-03-15,female,en,Main Office,mother,6265551234,maria.johnson@email.com,father,6265555678,david.johnson@email.com
+10002,Liam,Garcia,08/22/2021,male,es,West Branch,guardian,6265559999,rosa.martinez@email.com,,,
+10003,Sofia,Chen,2018-11-03,female,en,Main Office,mother,6265552222,jennifer.chen@email.com,grandparent,6265553333,grandma.chen@email.com

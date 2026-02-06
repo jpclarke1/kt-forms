@@ -1,0 +1,28 @@
+{
+  "query": "SELECT id, name, email, roleId FROM users ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, email, roleId FROM users ORDER BY id;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Joshua Clarke",
+      "email": "joshua.clarke@ktdoctor.com",
+      "roleId": "90123"
+    },
+    {
+      "id": "390693",
+      "name": "Ishara Samod",
+      "email": "ishara.samod@ktdoctor.com",
+      "roleId": "90123"
+    },
+    {
+      "id": "390760",
+      "name": "ishara.samod",
+      "email": "ishara.samod@ktdoctor.com",
+      "roleId": "90123"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\temail\troleId\n1\tJoshua Clarke\tjoshua.clarke@ktdoctor.com\t90123\n390693\tIshara Samod\tishara.samod@ktdoctor.com\t90123\n390760\tishara.samod\tishara.samod@ktdoctor.com\t90123\n",
+  "stderr": "",
+  "execution_time_ms": 51
+}

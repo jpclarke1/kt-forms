@@ -1,0 +1,15 @@
+{
+  "query": "SELECT token, expiresAt, usedAt FROM invite_links WHERE usedAt IS NULL AND expiresAt > NOW() ORDER BY createdAt DESC LIMIT 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT token, expiresAt, usedAt FROM invite_links WHERE usedAt IS NULL AND expiresAt > NOW() ORDER BY createdAt DESC LIMIT 1;",
+  "rows": [
+    {
+      "token": "d4c4f932b5974c8f96e4992cd02962afb2002820b9be4952",
+      "expiresAt": "2026-01-03 15:07:05",
+      "usedAt": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "token\texpiresAt\tusedAt\nd4c4f932b5974c8f96e4992cd02962afb2002820b9be4952\t2026-01-03 15:07:05\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 87
+}

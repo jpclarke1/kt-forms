@@ -1,0 +1,38 @@
+{
+  "query": "SELECT id, name, email, openId, roleId FROM users WHERE email LIKE '%test%' OR name LIKE '%Test%' OR openId LIKE 'test-%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, email, openId, roleId FROM users WHERE email LIKE '%test%' OR name LIKE '%Test%' OR openId LIKE 'test-%';",
+  "rows": [
+    {
+      "id": "390768",
+      "name": "Test Admin",
+      "email": "testadmin@test.com",
+      "openId": "test-admin-1767383779808",
+      "roleId": "90124"
+    },
+    {
+      "id": "390769",
+      "name": "Test User",
+      "email": "testuser@test.com",
+      "openId": "test-user-1767383779808",
+      "roleId": "90124"
+    },
+    {
+      "id": "393068",
+      "name": "Test Admin",
+      "email": "testadmin-1767405821156@test.com",
+      "openId": "test-admin-1767405821156",
+      "roleId": "90123"
+    },
+    {
+      "id": "393069",
+      "name": "Test User",
+      "email": "testuser-1767405821156@test.com",
+      "openId": "test-user-1767405821156",
+      "roleId": "90124"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\temail\topenId\troleId\n390768\tTest Admin\ttestadmin@test.com\ttest-admin-1767383779808\t90124\n390769\tTest User\ttestuser@test.com\ttest-user-1767383779808\t90124\n393068\tTest Admin\ttestadmin-1767405821156@test.com\ttest-admin-1767405821156\t90123\n393069\tTest User\ttestuser-1767405821156@test.com\ttest-user-1767405821156\t90124\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

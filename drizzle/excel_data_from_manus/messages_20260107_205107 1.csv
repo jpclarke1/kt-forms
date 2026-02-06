@@ -1,0 +1,65 @@
+id,externalId,patientId,contactId,phoneNumber,direction,content,status,sentByUserId,sentByUserName,timestamp,createdAt,updatedAt
+17,9373c2f3-83c3-48e5-9d89-13c9c03677b0,1,1,+18082762490,inbound,Got it,,,,2026-01-02 19:46:55,2026-01-02 20:44:33,2026-01-02 20:44:33
+18,d01ede24-80df-4ac3-b17b-9d57c99a76e7,1,1,+18082762490,outbound,Test message - ishara,sent,,Staff,2026-01-02 19:46:44,2026-01-02 20:44:33,2026-01-02 20:44:33
+19,28f2ce4b-67e8-4696-b228-42e2e3f03f43,1,1,+18082762490,outbound,hi,sent,,Staff,2026-01-02 16:25:03,2026-01-02 20:44:33,2026-01-02 20:44:33
+20,b8201c43-f0ea-48f2-99cf-5484b4646f4b,1,1,+18082762490,outbound,Please complete your forms using this link: https://modulo.manus.space/forms/faf788ce779cda8ee4c376f131461c7df96699205019dc39aaf8a56edfb9dbe4,sent,,Staff,2026-01-01 23:42:40,2026-01-02 20:44:33,2026-01-02 20:44:33
+21,191bc995-474b-4313-acbf-e219ea6df811,1,1,+18082762490,outbound,Please complete your forms using this link: https://3000-iglak6kxcj7sscckhz2gt-278897b1.us2.manus.computer/forms/c558c854a5e8dab40588826b983eb4ae0303bef6f37c48267ac7019bd1268387,sent,,Staff,2026-01-01 23:14:08,2026-01-02 20:44:33,2026-01-02 20:44:33
+22,c71937ac-6eab-4b79-a42d-73badb9bcbea,1,1,+18082762490,inbound,Hi,,,,2026-01-01 18:35:41,2026-01-02 20:44:33,2026-01-02 20:44:33
+23,a19a2e36-60f6-401b-a49c-8efa3d365a58,1,1,+18082762490,outbound,Hello! This is a test message from the new messaging integration.,sent,,Staff,2026-01-01 18:33:21,2026-01-02 20:44:33,2026-01-02 20:44:33
+24,3c37528a-7604-49d5-be72-719e01b11c93,1,1,+18082762490,outbound,This is a test message from your Pediatric Forms Management System.,sent,,Staff,2026-01-01 02:08:37,2026-01-02 20:44:33,2026-01-02 20:44:33
+25,291fa123-ef20-45c3-8f17-3cdcec54ba73,1,1,+18082762490,outbound,Test message from Joshua Clarke,sent,1,Joshua Clarke,2026-01-02 20:46:26,2026-01-02 20:46:25,2026-01-02 20:46:25
+30001,1d020593-1df4-446d-a044-fd25b08f6051,1,1,+18082762490,outbound,"Hi Joshua Clarke TEST TEST, please complete your medical forms before your appointment on January 5, 2026 at 08:00. Click here: https://3000-iofbbpsf2jmcrpbs7aj74-192182fa.us2.manus.computer/forms/47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802
+
+Questions? Call us at (818) 361-5437.",sent,1,Joshua Clarke,2026-01-04 04:12:13,2026-01-04 04:12:12,2026-01-04 04:12:12
+30002,7ad0269a-c284-45f9-b8bc-30ed27b94d00,1,1,+18082762490,outbound,"Hi Joshua Clarke TEST TEST, please complete your medical forms before your appointment on January 5, 2026 at 08:00. Click here: https://modulo.manus.space/forms/47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802
+
+Questions? Call us at (818) 361-5437.",sent,1,Joshua Clarke,2026-01-04 05:50:04,2026-01-04 05:50:03,2026-01-04 05:50:03
+30003,818567dd-64b9-41dc-a3a3-99d224b1b63e,1,1,+18082762490,outbound,"Hi Joshua Clarke TEST TEST, please complete your medical forms before your appointment on January 7, 2026 at 15:00. Click here: https://3000-irb1p3xcwmeruzbste7kr-c5e1fa46.us2.manus.computer/forms/5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9
+
+Questions? Call us at (818) 361-5437.",sent,1,Joshua Clarke,2026-01-04 06:42:55,2026-01-04 06:42:54,2026-01-04 06:42:54
+60001,4567b7ce-5154-4632-8f68-1c77f9ea5304,1,1,+18082762490,outbound,Test,sent,660070,Hirushi Guruge,2026-01-05 04:29:37,2026-01-05 04:29:36,2026-01-05 04:29:36
+60002,c4909447-7b0c-4adf-aeb8-990324fecc2c,1,1,+18082762490,inbound,Test,,,,2026-01-05 04:40:41,2026-01-05 04:42:47,2026-01-05 04:42:47
+60003,8deec54a-c9de-4fb0-939e-8e177788c684,1,1,+18082762490,inbound,Hi,,,,2026-01-05 04:32:51,2026-01-05 04:42:47,2026-01-05 04:42:47
+60004,f0c1f069-fecc-4ae3-885c-a983b821872f,1,1,+18082762490,outbound,"Hi Joshua Clarke TEST TEST, please complete your medical forms before your appointment on January 5, 2026 at 08:00. Click here: https://modulo.manus.space/forms/47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802
+
+Questions? Call us at (818) 361-5437.",sent,,Staff,2026-01-04 03:14:42,2026-01-05 04:42:47,2026-01-05 04:42:47
+60005,012b3217-3ca2-4f9a-abdb-73c959aa4e35,1,1,+18082762490,inbound,Test 2,,,,2026-01-05 04:43:03,2026-01-05 04:43:08,2026-01-05 04:43:08
+90001,59d81577-e647-43f5-b99f-585a524f30c6,1,1,+18082762490,inbound,STOP,,,,2026-01-05 06:10:54,2026-01-05 06:10:54,2026-01-05 06:10:54
+90002,977ea3c1-9416-48cd-8db6-8ef8cc9d72db,1,1,+18082762490,outbound,You have been unsubscribed from text messages. Reply START to opt back in at any time.,sent,,Staff,2026-01-05 06:10:55,2026-01-05 06:11:00,2026-01-05 06:11:00
+90003,136db1e1-3488-4191-aadf-ca3a393b93d6,1,1,+18082762490,inbound,START,,,,2026-01-05 06:11:16,2026-01-05 06:11:16,2026-01-05 06:11:16
+90004,6202330c-92e3-4573-81e9-38919544fac8,1,1,+18082762490,outbound,You have been re-subscribed to text messages. Reply STOP to unsubscribe at any time.,sent,,Staff,2026-01-05 06:11:17,2026-01-05 06:11:22,2026-01-05 06:11:22
+120001,284b14e6-0ba0-4f10-86c9-e1cad6066d24,1,1,+18082762490,outbound,Hello,sent,660069,thisuri.guruge,2026-01-05 09:52:16,2026-01-05 09:52:15,2026-01-05 09:52:15
+120002,9e84224c-724b-4494-8580-e2dbdf27096c,210001,90001,+10777123321,outbound,Hello,sent,660070,hirushi.guruge,2026-01-05 09:53:06,2026-01-05 09:53:06,2026-01-05 09:53:06
+150001,293bf822-9d96-456c-9b0a-cdf8215038e9,240025,120025,+17472068550,outbound,hello,sent,1,Joshua Clarke,2026-01-05 17:07:40,2026-01-05 17:07:39,2026-01-05 17:07:39
+150002,94b5c6bd-9808-428f-82af-cf8489c4e628,240025,120025,+17472068550,inbound,Hello,,,,2026-01-05 17:07:52,2026-01-05 17:07:56,2026-01-05 17:07:56
+150003,47f92441-3b57-4255-bf5b-561c5b142b17,240025,120025,+17472068550,outbound,"Hi Will Test, please complete your medical forms before your appointment on January 12, 2026 at 14:00. Click here: https://modulo.manus.space/forms/436194f8cf2b4dcf92e34c31ae0ba71ab900d0295ce14e06945537d106fc7475
+
+Questions? Call us at (818) 361-5437.",sent,1,Joshua Clarke,2026-01-05 17:37:09,2026-01-05 17:37:08,2026-01-05 17:37:08
+150004,1b10ff93-8cff-4efd-9744-db0c74979204,1,1,+18082762490,outbound,"Hi Joshua! This is a reminder about your appointment at La Canada on January 6, 2026 at 10:00.
+
+Please complete your forms before your visit: https://modulo.manus.space/forms/4c522c74e4644d2cb2338bd627ae75950ff0b2e1bc5c4359a005963e2dc28e65
+
+Questions? Call us at (818) 361-5437.",sent,,Automated Reminder,2026-01-05 18:31:27,2026-01-05 18:31:27,2026-01-05 18:31:27
+150005,07844723-0f0a-41f7-8c84-fe8530a4fdf1,240025,120025,+17472068550,outbound,"Hi Will! This is a reminder about your appointment at Canyon Country on January 6, 2026 at 15:00.
+
+Thank you for completing your forms! We look forward to seeing you.
+
+Questions? Call us at (818) 361-5437.",sent,,Automated Reminder,2026-01-05 18:40:42,2026-01-05 18:40:41,2026-01-05 18:40:41
+150006,d3dea18f-204a-46ff-93fd-eaffdb5ff1a9,240025,120025,+17472068550,outbound,"Hi Will! This is a reminder about your appointment at Canyon Country on January 12, 2026 at 14:00.
+
+Please complete your forms before your visit: https://modulo.manus.space/forms/436194f8cf2b4dcf92e34c31ae0ba71ab900d0295ce14e06945537d106fc7475
+
+Questions? Call us at (818) 361-5437.",sent,,Automated Reminder,2026-01-05 18:51:02,2026-01-05 18:51:02,2026-01-05 18:51:02
+150007,dddae72c-0062-46e5-bb5e-6b13a0e688a9,240029,120028,+14244890739,outbound,hi,sent,1,Joshua Clarke,2026-01-05 19:14:01,2026-01-05 19:14:01,2026-01-05 19:14:01
+150008,1be3965a-0fbc-41e6-8471-417bfc244eb1,240029,120028,+14244890739,inbound,Confirming my appointment ,,,,2026-01-05 19:14:39,2026-01-05 19:14:39,2026-01-05 19:14:39
+150009,3454f935-e5ae-4a69-805e-7f3af4e0e2fa,240029,120028,+14244890739,outbound,"Hi Jose Test, please complete your medical forms before your appointment on January 6, 2026 at 13:00. Click here: https://modulo.manus.space/forms/7b37acdebbb442818480b1056b0b3475c919331407cc4c87b6421a7c91ddc084
+
+Questions? Call us at (818) 361-5437.",sent,1,Joshua Clarke,2026-01-05 19:17:24,2026-01-05 19:17:23,2026-01-05 19:17:23
+150010,0ced820c-2c42-43fe-98e3-9e9e4a5eefa3,240030,120029,+13238648764,outbound,This is a test message from your Pediatric Forms Management System.,sent,,Staff,2026-01-02 16:29:19,2026-01-05 19:18:15,2026-01-05 19:18:15
+150011,8526102e-27e0-4e31-9f74-ea3ddd7fdd7b,240030,120029,+13238648764,outbound,"Hi Sunil Test, please complete your medical forms before your appointment on January 9, 2026 at 15:00. Click here: https://modulo.manus.space/forms/a521e0d0e72c463383907ae5545bcc18002232dfdd9a4d23be397a441ff979c3
+
+Questions? Call us at (818) 361-5437.",sent,1,Joshua Clarke,2026-01-05 19:19:21,2026-01-05 19:19:21,2026-01-05 19:19:21
+150012,94189982-80e9-4346-84a0-8580394895bc,240029,120028,+14244890739,inbound,,,,,2026-01-05 19:24:58,2026-01-05 19:25:02,2026-01-05 19:25:02
+150013,3bb751e7-abcc-4dd5-a8ab-46dd0fd57b24,1,1,+18082762490,outbound,"Hi Joshua Clarke TEST TEST, please complete your medical forms before your appointment on January 7, 2026 at 15:00. Click here: https://modulo.manus.space/forms/5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9
+
+Questions? Call us at (818) 361-5437.",sent,1,Joshua Clarke,2026-01-05 19:43:03,2026-01-05 19:43:03,2026-01-05 19:43:03

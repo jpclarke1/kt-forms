@@ -1,0 +1,9 @@
+{
+  "query": "-- Insert document completion status for completed sessions that don't have status records\nINSERT INTO document_completion_status (sessionId, documentId, status, totalFields, requiredFields, filledFields, filledRequiredFields, createdAt, updatedAt)\nSELECT DISTINCT pfs.id, dgi.documentId, 'completed', 0, 0, 0, 0, NOW(), NOW()\nFROM patient_form_sessions pfs\nJOIN session_document_groups sdg ON pfs.id = sdg.sessionId\nJOIN document_group_items dgi ON sdg.documentGroupId = dgi.documentGroupId\nLEFT JOIN document_completion_status dcs ON pfs.id = dcs.sessionId AND dgi.documentId = dcs.documentId\nWHERE pfs.status = 'completed' AND dcs.id IS NULL;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute -- Insert document completion status for completed sessions that don't have status records\nINSERT INTO document_completion_status (sessionId, documentId, status, totalFields, requiredFields, filledFields, filledRequiredFields, createdAt, updatedAt)\nSELECT DISTINCT pfs.id, dgi.documentId, 'completed', 0, 0, 0, 0, NOW(), NOW()\nFROM patient_form_sessions pfs\nJOIN session_document_groups sdg ON pfs.id = sdg.sessionId\nJOIN document_group_items dgi ON sdg.documentGroupId = dgi.documentGroupId\nLEFT JOIN document_completion_status dcs ON pfs.id = dcs.sessionId AND dgi.documentId = dcs.documentId\nWHERE pfs.status = 'completed' AND dcs.id IS NULL;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 236
+}

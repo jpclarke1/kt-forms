@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm db:push:*)",
+      "Bash(pnpm install:*)",
+      "Bash(node -e:*)",
+      "Bash(dir:*)",
+      "Bash(pnpm exec drizzle-kit generate:*)",
+      "Bash(pnpm exec drizzle-kit:*)",
+      "Bash(pnpm dev)",
+      "Bash(pnpm exec tsx:*)",
+      "Bash(wc:*)",
+      "Bash(python scripts/migrate_csv_to_supabase.py:*)",
+      "Bash(timeout 10 tail:*)",
+      "Bash(exit 0)",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(if not exist api mkdir api)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm run build:*)",
+      "Bash(pnpm exec tsc:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 10 pnpm dev:*)",
+      "Bash(timeout 15 pnpm dev:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(npx tsx:*)",
+      "Bash(gh issue close:*)"
+    ]
+  },
+  "outputStyle": "Explanatory"
+}

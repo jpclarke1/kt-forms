@@ -1,0 +1,17 @@
+{
+  "query": "SELECT id, accessToken, adoptedSignature IS NOT NULL as has_signature, adoptedInitials, status FROM patient_form_sessions WHERE accessToken LIKE '47a578f8%' LIMIT 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, accessToken, adoptedSignature IS NOT NULL as has_signature, adoptedInitials, status FROM patient_form_sessions WHERE accessToken LIKE '47a578f8%' LIMIT 1;",
+  "rows": [
+    {
+      "id": "180002",
+      "accessToken": "47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802",
+      "has_signature": "0",
+      "adoptedInitials": "NULL",
+      "status": "in_progress"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\taccessToken\thas_signature\tadoptedInitials\tstatus\n180002\t47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802\t0\tNULL\tin_progress\n",
+  "stderr": "",
+  "execution_time_ms": 58
+}

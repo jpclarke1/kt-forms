@@ -1,0 +1,40 @@
+{
+  "query": "SELECT \n  p.id as patient_id,\n  p.firstName,\n  p.lastName,\n  COUNT(pfs.id) as session_count\nFROM patients p\nINNER JOIN patient_form_sessions pfs ON p.id = pfs.patientId\nGROUP BY p.id, p.firstName, p.lastName\nHAVING COUNT(pfs.id) > 0\nORDER BY session_count DESC\nLIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT \n  p.id as patient_id,\n  p.firstName,\n  p.lastName,\n  COUNT(pfs.id) as session_count\nFROM patients p\nINNER JOIN patient_form_sessions pfs ON p.id = pfs.patientId\nGROUP BY p.id, p.firstName, p.lastName\nHAVING COUNT(pfs.id) > 0\nORDER BY session_count DESC\nLIMIT 5;",
+  "rows": [
+    {
+      "patient_id": "1",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST",
+      "session_count": "16"
+    },
+    {
+      "patient_id": "30001",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST",
+      "session_count": "10"
+    },
+    {
+      "patient_id": "210002",
+      "firstName": "Test",
+      "lastName": "New",
+      "session_count": "4"
+    },
+    {
+      "patient_id": "30002",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST",
+      "session_count": "4"
+    },
+    {
+      "patient_id": "30005",
+      "firstName": "Olivia",
+      "lastName": "Garcia TEST TEST",
+      "session_count": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "patient_id\tfirstName\tlastName\tsession_count\n1\tJoshua\tClarke TEST TEST\t16\n30001\tEmma\tRodriguez TEST TEST\t10\n210002\tTest\tNew\t4\n30002\tLiam\tJohnson TEST TEST\t4\n30005\tOlivia\tGarcia TEST TEST\t1\n",
+  "stderr": "",
+  "execution_time_ms": 62
+}

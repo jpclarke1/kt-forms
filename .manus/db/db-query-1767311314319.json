@@ -1,0 +1,16 @@
+{
+  "query": "SELECT id, name, s3Url, fileType FROM documents WHERE id = 120044 LIMIT 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, s3Url, fileType FROM documents WHERE id = 120044 LIMIT 1;",
+  "rows": [
+    {
+      "id": "120044",
+      "name": "NOTICE OF PRIVACY PRACTICES",
+      "s3Url": "https://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295871567_NOTICE_OF_PRIVACY_PRACTICES_1d26e4b3.pdf",
+      "fileType": "pdf"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\ts3Url\tfileType\n120044\tNOTICE OF PRIVACY PRACTICES\thttps://d2xsxph8kpxj0f.cloudfront.net/310519663262380420/cZo8as8SL4JmX96o7oqmvf/documents/1767295871567_NOTICE_OF_PRIVACY_PRACTICES_1d26e4b3.pdf\tpdf\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

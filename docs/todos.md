@@ -1,0 +1,1 @@
+- [ ] **RUN MIGRATION**: Execute `drizzle/0009_fix_staff_sender_names.sql` to fix messages showing "Sent by Staff" instead of actual sender names. (Note: Currently locked out of database due to Windows Hello auth device issue)

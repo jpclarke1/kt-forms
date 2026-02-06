@@ -1,0 +1,8 @@
+{
+  "query": "SELECT token FROM patient_form_links ORDER BY created_at DESC LIMIT 1",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT token FROM patient_form_links ORDER BY created_at DESC LIMIT 1",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1146 (42S02) at line 1: Table 'czo8as8sl4jmx96o7oqmvf.patient_form_links' doesn't exist"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "query": "SELECT id, code, name, category FROM visit_types WHERE code LIKE '%SHOT%' OR name LIKE '%Shot%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, code, name, category FROM visit_types WHERE code LIKE '%SHOT%' OR name LIKE '%Shot%';",
+  "rows": [
+    {
+      "id": "90051",
+      "code": "FLUSHOT",
+      "name": "FLU SHOT VISIT",
+      "category": "shot_visit"
+    },
+    {
+      "id": "90052",
+      "code": "SHOT VISIT",
+      "name": "SHOT VISIT",
+      "category": "shot_visit"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tcode\tname\tcategory\n90051\tFLUSHOT\tFLU SHOT VISIT\tshot_visit\n90052\tSHOT VISIT\tSHOT VISIT\tshot_visit\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

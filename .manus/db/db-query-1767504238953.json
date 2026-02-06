@@ -1,0 +1,45 @@
+{
+  "query": "SELECT pfs.accessToken, p.firstName, p.lastName, p.dateOfBirth, TIMESTAMPDIFF(YEAR, p.dateOfBirth, CURDATE()) as age \nFROM patient_form_sessions pfs \nJOIN patients p ON pfs.patientId = p.id \nWHERE pfs.status = 'pending' OR pfs.status = 'in_progress'\nORDER BY p.dateOfBirth DESC \nLIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT pfs.accessToken, p.firstName, p.lastName, p.dateOfBirth, TIMESTAMPDIFF(YEAR, p.dateOfBirth, CURDATE()) as age \nFROM patient_form_sessions pfs \nJOIN patients p ON pfs.patientId = p.id \nWHERE pfs.status = 'pending' OR pfs.status = 'in_progress'\nORDER BY p.dateOfBirth DESC \nLIMIT 5;",
+  "rows": [
+    {
+      "accessToken": "6e144b8bd0f4317c5638cb23d75ae111294982883ff2b766996fb955d3b9803d",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST",
+      "dateOfBirth": "2020-07-22",
+      "age": "5"
+    },
+    {
+      "accessToken": "417ab23aa9eade37fa3f0693c9c1b933b73b9b2b7b8d2ce193fde29fceab7fad",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST",
+      "dateOfBirth": "2020-07-22",
+      "age": "5"
+    },
+    {
+      "accessToken": "68f4b91876eb43e88b8822b2c6f6ce5c9368a96ea808e9295a6a1aded3e5ce20",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST",
+      "dateOfBirth": "2020-07-22",
+      "age": "5"
+    },
+    {
+      "accessToken": "274af19d13548c83911be6a9ad3f39a0e15d647d65ad792ea83fed1e613eab47",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST",
+      "dateOfBirth": "2020-07-22",
+      "age": "5"
+    },
+    {
+      "accessToken": "910804e4ad3d19431894c2edfa1f7e0da1dc23084f3f40f6e0b2cef8c1e4d910",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST",
+      "dateOfBirth": "2018-03-16",
+      "age": "7"
+    }
+  ],
+  "messages": [],
+  "stdout": "accessToken\tfirstName\tlastName\tdateOfBirth\tage\n6e144b8bd0f4317c5638cb23d75ae111294982883ff2b766996fb955d3b9803d\tLiam\tJohnson TEST TEST\t2020-07-22\t5\n417ab23aa9eade37fa3f0693c9c1b933b73b9b2b7b8d2ce193fde29fceab7fad\tLiam\tJohnson TEST TEST\t2020-07-22\t5\n68f4b91876eb43e88b8822b2c6f6ce5c9368a96ea808e9295a6a1aded3e5ce20\tLiam\tJohnson TEST TEST\t2020-07-22\t5\n274af19d13548c83911be6a9ad3f39a0e15d647d65ad792ea83fed1e613eab47\tLiam\tJohnson TEST TEST\t2020-07-22\t5\n910804e4ad3d19431894c2edfa1f7e0da1dc23084f3f40f6e0b2cef8c1e4d910\tEmma\tRodriguez TEST TEST\t2018-03-16\t7\n",
+  "stderr": "",
+  "execution_time_ms": 63
+}

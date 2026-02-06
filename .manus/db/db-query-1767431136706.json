@@ -1,0 +1,17 @@
+{
+  "query": "SELECT id, name, isConsent, ageGroup, isActive FROM document_groups WHERE isConsent = 1 OR name LIKE '%Consent%' OR name LIKE '%consent%'",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, isConsent, ageGroup, isActive FROM document_groups WHERE isConsent = 1 OR name LIKE '%Consent%' OR name LIKE '%consent%'",
+  "rows": [
+    {
+      "id": "150010",
+      "name": "Test Consents",
+      "isConsent": "1",
+      "ageGroup": "pediatric",
+      "isActive": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tisConsent\tageGroup\tisActive\n150010\tTest Consents\t1\tpediatric\t1\n",
+  "stderr": "",
+  "execution_time_ms": 65
+}

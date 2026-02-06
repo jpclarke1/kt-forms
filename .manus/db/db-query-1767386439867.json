@@ -1,0 +1,94 @@
+{
+  "query": "SHOW TABLES;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SHOW TABLES;",
+  "rows": [
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "__drizzle_migrations"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "appointments"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "completed_form_pdfs"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "consent_history"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "contact_information"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "document_fields"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "document_group_items"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "document_groups"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "documents"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "form_packets"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "forms_sent"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "invite_links"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "locations"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "messages"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "modulo_sessions"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "oauth_tokens"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "password_reset_tokens"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "patient_form_responses"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "patient_form_sessions"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "patients"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "permissions"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "role_permissions"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "roles"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "signnow_templates"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "sms_delivery"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "system_notifications"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "users"
+    },
+    {
+      "Tables_in_cZo8as8SL4JmX96o7oqmvf": "visit_types"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_cZo8as8SL4JmX96o7oqmvf\n__drizzle_migrations\nappointments\ncompleted_form_pdfs\nconsent_history\ncontact_information\ndocument_fields\ndocument_group_items\ndocument_groups\ndocuments\nform_packets\nforms_sent\ninvite_links\nlocations\nmessages\nmodulo_sessions\noauth_tokens\npassword_reset_tokens\npatient_form_responses\npatient_form_sessions\npatients\npermissions\nrole_permissions\nroles\nsignnow_templates\nsms_delivery\nsystem_notifications\nusers\nvisit_types\n",
+  "stderr": "",
+  "execution_time_ms": 57
+}

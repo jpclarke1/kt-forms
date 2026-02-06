@@ -1,0 +1,100 @@
+{
+  "query": "SELECT \n  pfs.id as session_id,\n  pfs.appointmentId,\n  pfs.patientId,\n  pfs.status as session_status,\n  pfs.createdAt,\n  dg.name as document_group_name,\n  dg.isConsent\nFROM patient_form_sessions pfs\nLEFT JOIN document_groups dg ON pfs.documentGroupId = dg.id\nWHERE pfs.appointmentId IS NULL\nORDER BY pfs.createdAt DESC\nLIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT \n  pfs.id as session_id,\n  pfs.appointmentId,\n  pfs.patientId,\n  pfs.status as session_status,\n  pfs.createdAt,\n  dg.name as document_group_name,\n  dg.isConsent\nFROM patient_form_sessions pfs\nLEFT JOIN document_groups dg ON pfs.documentGroupId = dg.id\nWHERE pfs.appointmentId IS NULL\nORDER BY pfs.createdAt DESC\nLIMIT 10;",
+  "rows": [
+    {
+      "session_id": "240003",
+      "appointmentId": "NULL",
+      "patientId": "210002",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-05 10:10:59",
+      "document_group_name": "test",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "240002",
+      "appointmentId": "NULL",
+      "patientId": "210002",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-05 10:10:23",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "240001",
+      "appointmentId": "NULL",
+      "patientId": "210002",
+      "session_status": "completed",
+      "createdAt": "2026-01-05 10:00:21",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "210004",
+      "appointmentId": "NULL",
+      "patientId": "30001",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-04 17:57:40",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "210003",
+      "appointmentId": "NULL",
+      "patientId": "1",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-04 17:51:23",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "210002",
+      "appointmentId": "NULL",
+      "patientId": "1",
+      "session_status": "pending",
+      "createdAt": "2026-01-04 17:48:33",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "210001",
+      "appointmentId": "NULL",
+      "patientId": "30001",
+      "session_status": "pending",
+      "createdAt": "2026-01-04 17:18:21",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "150009",
+      "appointmentId": "NULL",
+      "patientId": "30001",
+      "session_status": "pending",
+      "createdAt": "2026-01-03 07:53:32",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "150005",
+      "appointmentId": "NULL",
+      "patientId": "30002",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-03 06:50:56",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0"
+    },
+    {
+      "session_id": "150004",
+      "appointmentId": "NULL",
+      "patientId": "30001",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-03 06:47:56",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "session_id\tappointmentId\tpatientId\tsession_status\tcreatedAt\tdocument_group_name\tisConsent\n240003\tNULL\t210002\tin_progress\t2026-01-05 10:10:59\ttest\t0\n240002\tNULL\t210002\tin_progress\t2026-01-05 10:10:23\tUpdated Test Document Group\t0\n240001\tNULL\t210002\tcompleted\t2026-01-05 10:00:21\tShot Visit\t0\n210004\tNULL\t30001\tin_progress\t2026-01-04 17:57:40\tShot Visit\t0\n210003\tNULL\t1\tin_progress\t2026-01-04 17:51:23\tShot Visit\t0\n210002\tNULL\t1\tpending\t2026-01-04 17:48:33\tShot Visit\t0\n210001\tNULL\t30001\tpending\t2026-01-04 17:18:21\tUpdated Test Document Group\t0\n150009\tNULL\t30001\tpending\t2026-01-03 07:53:32\tUpdated Test Document Group\t0\n150005\tNULL\t30002\tin_progress\t2026-01-03 06:50:56\tUpdated Test Document Group\t0\n150004\tNULL\t30001\tin_progress\t2026-01-03 06:47:56\tUpdated Test Document Group\t0\n",
+  "stderr": "",
+  "execution_time_ms": 59
+}

@@ -1,0 +1,9 @@
+{
+  "query": "\nINSERT INTO contact_information (patientId, contactType, email, phone, isPrimary, createdAt, updatedAt) VALUES\n(2, 'both', 'emma.rodriguez@email.com', '+18185551001', true, NOW(), NOW()),\n(3, 'both', 'liam.johnson@email.com', '+18185551002', true, NOW(), NOW()),\n(4, 'both', 'sofia.martinez@email.com', '+18185551003', true, NOW(), NOW()),\n(5, 'both', 'noah.williams@email.com', '+18185551004', true, NOW(), NOW()),\n(6, 'both', 'olivia.garcia@email.com', '+18185551005', true, NOW(), NOW()),\n(7, 'both', 'mason.brown@email.com', '+18185551006', true, NOW(), NOW()),\n(8, 'both', 'isabella.lopez@email.com', '+18185551007', true, NOW(), NOW()),\n(9, 'both', 'ethan.davis@email.com', '+18185551008', true, NOW(), NOW());\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute \nINSERT INTO contact_information (patientId, contactType, email, phone, isPrimary, createdAt, updatedAt) VALUES\n(2, 'both', 'emma.rodriguez@email.com', '+18185551001', true, NOW(), NOW()),\n(3, 'both', 'liam.johnson@email.com', '+18185551002', true, NOW(), NOW()),\n(4, 'both', 'sofia.martinez@email.com', '+18185551003', true, NOW(), NOW()),\n(5, 'both', 'noah.williams@email.com', '+18185551004', true, NOW(), NOW()),\n(6, 'both', 'olivia.garcia@email.com', '+18185551005', true, NOW(), NOW()),\n(7, 'both', 'mason.brown@email.com', '+18185551006', true, NOW(), NOW()),\n(8, 'both', 'isabella.lopez@email.com', '+18185551007', true, NOW(), NOW()),\n(9, 'both', 'ethan.davis@email.com', '+18185551008', true, NOW(), NOW());\n",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 63
+}

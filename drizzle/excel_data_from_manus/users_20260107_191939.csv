@@ -1,0 +1,11 @@
+id,openId,name,email,loginMethod,role,createdAt,updatedAt,lastSignedIn,roleId,isActive,passwordHash
+1,FCKzxP8J9so2FnNHM8ck3g,Joshua Clarke,joshua.clarke@ktdoctor.com,google,admin,2025-12-31 16:53:46,2026-01-06 23:52:02,2026-01-06 23:52:02,90123,1,$2b$12$gY0vX3x47Xd2iJQ0SlItxeKD3P96CTZwl9kKlJ6FMMWkIiHD8s66y
+390693,ZFwGjjeaTUp6gpzMEYdDWJ,Ishara Samod,ishara.samod@ktdoctor.com,password,user,2026-01-02 19:40:45,2026-01-03 02:15:06,2026-01-03 02:15:06,90123,1,$2b$12$h0./HcHV.4BttYl.BKZ5beL0h6l3huVmFYG3xEDhvxC6RvEudot7u
+660069,WucMwNP8bGfNpFCrvcC7ZG,thisuri.guruge,thisuri.guruge@ktdoctor.com,email,user,2026-01-05 02:30:32,2026-01-06 21:18:46,2026-01-06 21:18:47,,1,$2b$12$pQHRqXfzmRmCmvy5xTWQwe5r9uESgEUwzvj6pSdXDJUKVHt3rQUqO
+660070,khyPT8MYGYAf6KLafd8Adc,hirushi.guruge,hirushi.guruge@ktdoctor.com,email,user,2026-01-05 02:31:09,2026-01-06 17:52:39,2026-01-06 17:52:40,90123,1,$2b$12$Odk.llrOtF2KOxiX004R/..v4dDI1hQ66Au7Vw3Q6mxVwpLKrtguC
+992505,6uf388DVPtgbrrhuNQHBc8,Melon Perera,melon.perera@ktdoctor.com,password,user,2026-01-05 17:33:34,2026-01-05 19:12:58,2026-01-05 19:12:58,90123,1,$2b$12$t6VVkLkdMtyHYfATTChYxe0A5MvncPP/TwDhMZFUJisOl/A0W45wa
+993368,FwRwYecHJkSbrjrCATHYME,William Struve,wstruve2@gmail.com,google,user,2026-01-05 17:50:48,2026-01-06 23:52:02,2026-01-06 23:52:02,90124,0,
+995319,eSHwWTjDqpP4PQQsFrNuiA,SUNIL DE SILVA,kidsandteensmedical@gmail.com,google,user,2026-01-06 01:05:42,2026-01-06 01:06:16,2026-01-06 01:06:17,90124,1,
+995440,local_42bdf93eded04ca9ad055cfc692766d6,William Struve,william.struve@ktdoctor.com,password,user,2026-01-06 01:16:59,2026-01-06 01:17:06,2026-01-06 01:17:06,,1,$2b$12$Vmt1SxA7MvMkqkgd8dP57ezIdo2BdYRAtx1YgMf70eo98Uo4zcxGG
+1050261,N2TfbstdRZJUrxfS655reH,Nisitha Devinda,nisitha.devinda@ktdoctor.com,password,user,2026-01-06 18:05:00,2026-01-06 19:49:26,2026-01-06 19:49:27,,1,$2b$12$xfjRey7udGm857dQwovo9.RcZ1QfyOMjZOSoVr0p5xQgvhV.APAsG
+1080286,test-comm-1767735426247,Test Communication User,test-comm-1767735426247@test.com,,user,2026-01-06 21:37:06,2026-01-06 21:37:06,2026-01-06 21:37:06,90124,1,

@@ -1,0 +1,35 @@
+{
+  "query": "SELECT DISTINCT p.id, p.firstName, p.lastName\nFROM patients p\nINNER JOIN patient_form_sessions pfs ON p.id = pfs.patientId\nINNER JOIN session_document_groups sdg ON pfs.id = sdg.sessionId\nLIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT DISTINCT p.id, p.firstName, p.lastName\nFROM patients p\nINNER JOIN patient_form_sessions pfs ON p.id = pfs.patientId\nINNER JOIN session_document_groups sdg ON pfs.id = sdg.sessionId\nLIMIT 5;",
+  "rows": [
+    {
+      "id": "30001",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST"
+    },
+    {
+      "id": "30005",
+      "firstName": "Olivia",
+      "lastName": "Garcia TEST TEST"
+    },
+    {
+      "id": "210002",
+      "firstName": "Test",
+      "lastName": "New"
+    },
+    {
+      "id": "30002",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST"
+    },
+    {
+      "id": "1",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tfirstName\tlastName\n30001\tEmma\tRodriguez TEST TEST\n30005\tOlivia\tGarcia TEST TEST\n210002\tTest\tNew\n30002\tLiam\tJohnson TEST TEST\n1\tJoshua\tClarke TEST TEST\n",
+  "stderr": "",
+  "execution_time_ms": 59
+}

@@ -1,0 +1,155 @@
+{
+  "query": "SELECT id, name, category FROM visit_types WHERE category = 'sick_visit' OR name LIKE '%sick%' OR name LIKE '%Sick%' OR name LIKE '%NEW PT%' OR name LIKE '%EST PT%' ORDER BY name",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, category FROM visit_types WHERE category = 'sick_visit' OR name LIKE '%sick%' OR name LIKE '%Sick%' OR name LIKE '%NEW PT%' OR name LIKE '%EST PT%' ORDER BY name",
+  "rows": [
+    {
+      "id": "90036",
+      "name": "ADULT SICK VISIT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90006",
+      "name": "EST PT 1 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90015",
+      "name": "EST PT 12 MONTH CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90030",
+      "name": "EST PT 12-17 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90017",
+      "name": "EST PT 15 MONTH CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90032",
+      "name": "EST PT 18 AND OVER CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90008",
+      "name": "EST PT 2 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90021",
+      "name": "EST PT 2 Year Well Visit",
+      "category": "well_visit"
+    },
+    {
+      "id": "90024",
+      "name": "EST PT 3-4 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90010",
+      "name": "EST PT 4 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90026",
+      "name": "EST PT 5-8 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90012",
+      "name": "EST PT 6 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90028",
+      "name": "EST PT 9-11 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90039",
+      "name": "NEW PATIENT SICK VISIT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90005",
+      "name": "NEW PT 1 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90014",
+      "name": "NEW PT 12 MONTH CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90029",
+      "name": "NEW PT 12-17 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90016",
+      "name": "NEW PT 15 MONTH CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90007",
+      "name": "NEW PT 2 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90020",
+      "name": "NEW PT 2 Year Well Visit",
+      "category": "well_visit"
+    },
+    {
+      "id": "90023",
+      "name": "NEW PT 3-4 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90009",
+      "name": "NEW PT 4 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90025",
+      "name": "NEW PT 5-8 YR CHECK UPS",
+      "category": "well_visit"
+    },
+    {
+      "id": "90011",
+      "name": "NEW PT 6 MONTH CHECKUP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90027",
+      "name": "NEW PT 9-11 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90031",
+      "name": "NEW PT OVER 18 YR CHECK UP",
+      "category": "well_visit"
+    },
+    {
+      "id": "90037",
+      "name": "SICK ESTABLISHED PATIENT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90038",
+      "name": "SICK VIST",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90041",
+      "name": "WALK IN SICK VISIT",
+      "category": "sick_visit"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcategory\n90036\tADULT SICK VISIT\tsick_visit\n90006\tEST PT 1 MONTH CHECKUP\twell_visit\n90015\tEST PT 12 MONTH CHECK UP\twell_visit\n90030\tEST PT 12-17 YR CHECK UP\twell_visit\n90017\tEST PT 15 MONTH CHECK UP\twell_visit\n90032\tEST PT 18 AND OVER CHECK UP\twell_visit\n90008\tEST PT 2 MONTH CHECKUP\twell_visit\n90021\tEST PT 2 Year Well Visit\twell_visit\n90024\tEST PT 3-4 YR CHECK UP\twell_visit\n90010\tEST PT 4 MONTH CHECKUP\twell_visit\n90026\tEST PT 5-8 YR CHECK UP\twell_visit\n90012\tEST PT 6 MONTH CHECKUP\twell_visit\n90028\tEST PT 9-11 YR CHECK UP\twell_visit\n90039\tNEW PATIENT SICK VISIT\tsick_visit\n90005\tNEW PT 1 MONTH CHECKUP\twell_visit\n90014\tNEW PT 12 MONTH CHECK UP\twell_visit\n90029\tNEW PT 12-17 YR CHECK UP\twell_visit\n90016\tNEW PT 15 MONTH CHECK UP\twell_visit\n90007\tNEW PT 2 MONTH CHECKUP\twell_visit\n90020\tNEW PT 2 Year Well Visit\twell_visit\n90023\tNEW PT 3-4 YR CHECK UP\twell_visit\n90009\tNEW PT 4 MONTH CHECKUP\twell_visit\n90025\tNEW PT 5-8 YR CHECK UPS\twell_visit\n90011\tNEW PT 6 MONTH CHECKUP\twell_visit\n90027\tNEW PT 9-11 YR CHECK UP\twell_visit\n90031\tNEW PT OVER 18 YR CHECK UP\twell_visit\n90037\tSICK ESTABLISHED PATIENT\tsick_visit\n90038\tSICK VIST\tsick_visit\n90041\tWALK IN SICK VISIT\tsick_visit\n",
+  "stderr": "",
+  "execution_time_ms": 52
+}

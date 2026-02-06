@@ -1,0 +1,9 @@
+{
+  "query": "-- Update existing document completion status records to 'completed' for sessions that are completed\nUPDATE document_completion_status dcs\nJOIN patient_form_sessions pfs ON dcs.sessionId = pfs.id\nSET dcs.status = 'completed', dcs.updatedAt = NOW()\nWHERE pfs.status = 'completed' AND dcs.status != 'completed';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute -- Update existing document completion status records to 'completed' for sessions that are completed\nUPDATE document_completion_status dcs\nJOIN patient_form_sessions pfs ON dcs.sessionId = pfs.id\nSET dcs.status = 'completed', dcs.updatedAt = NOW()\nWHERE pfs.status = 'completed' AND dcs.status != 'completed';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 106
+}

@@ -1,0 +1,55 @@
+{
+  "query": "SELECT * FROM appointments ORDER BY id DESC LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT * FROM appointments ORDER BY id DESC LIMIT 5;",
+  "rows": [
+    {
+      "id": "60001",
+      "patientId": "30002",
+      "appointmentDate": "2026-01-10 00:00:00",
+      "visitCode": "APT-1767424240423",
+      "visitType": "well_visit",
+      "status": "scheduled",
+      "notes": "NULL",
+      "createdAt": "2026-01-03 07:10:40",
+      "updatedAt": "2026-01-03 07:10:40",
+      "locationId": "NULL",
+      "visitTypeId": "NULL",
+      "appointmentTime": "NULL",
+      "formSessionId": "NULL"
+    },
+    {
+      "id": "30001",
+      "patientId": "1",
+      "appointmentDate": "2025-12-31 17:00:00",
+      "visitCode": "15M Visit",
+      "visitType": "well_visit",
+      "status": "scheduled",
+      "notes": "NULL",
+      "createdAt": "2026-01-01 00:08:34",
+      "updatedAt": "2026-01-01 00:08:34",
+      "locationId": "7",
+      "visitTypeId": "NULL",
+      "appointmentTime": "NULL",
+      "formSessionId": "NULL"
+    },
+    {
+      "id": "1",
+      "patientId": "1",
+      "appointmentDate": "2025-12-31 17:00:00",
+      "visitCode": "12 Month Visit",
+      "visitType": "well_visit",
+      "status": "scheduled",
+      "notes": "NULL",
+      "createdAt": "2025-12-31 20:38:22",
+      "updatedAt": "2025-12-31 20:38:22",
+      "locationId": "8",
+      "visitTypeId": "NULL",
+      "appointmentTime": "NULL",
+      "formSessionId": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientId\tappointmentDate\tvisitCode\tvisitType\tstatus\tnotes\tcreatedAt\tupdatedAt\tlocationId\tvisitTypeId\tappointmentTime\tformSessionId\n60001\t30002\t2026-01-10 00:00:00\tAPT-1767424240423\twell_visit\tscheduled\tNULL\t2026-01-03 07:10:40\t2026-01-03 07:10:40\tNULL\tNULL\tNULL\tNULL\n30001\t1\t2025-12-31 17:00:00\t15M Visit\twell_visit\tscheduled\tNULL\t2026-01-01 00:08:34\t2026-01-01 00:08:34\t7\tNULL\tNULL\tNULL\n1\t1\t2025-12-31 17:00:00\t12 Month Visit\twell_visit\tscheduled\tNULL\t2025-12-31 20:38:22\t2025-12-31 20:38:22\t8\tNULL\tNULL\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 66
+}

@@ -1,0 +1,194 @@
+{
+  "query": "DESCRIBE document_fields;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute DESCRIBE document_fields;",
+  "rows": [
+    {
+      "Field": "id",
+      "Type": "int(11)",
+      "Null": "NO",
+      "Key": "PRI",
+      "Default": "NULL",
+      "Extra": "auto_increment"
+    },
+    {
+      "Field": "documentId",
+      "Type": "int(11)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "fieldType",
+      "Type": "enum('text','checkbox','radio','signature','date','initials','number','phone','ssn')",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "fieldName",
+      "Type": "varchar(100)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "label",
+      "Type": "varchar(200)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "placeholder",
+      "Type": "varchar(200)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "groupName",
+      "Type": "varchar(100)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "pageNumber",
+      "Type": "int(11)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "1",
+      "Extra": ""
+    },
+    {
+      "Field": "positionX",
+      "Type": "int(11)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "positionY",
+      "Type": "int(11)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "width",
+      "Type": "int(11)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "height",
+      "Type": "int(11)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "isRequired",
+      "Type": "tinyint(1)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "0",
+      "Extra": ""
+    },
+    {
+      "Field": "defaultValue",
+      "Type": "text",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "validationPattern",
+      "Type": "varchar(255)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    },
+    {
+      "Field": "sortOrder",
+      "Type": "int(11)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "0",
+      "Extra": ""
+    },
+    {
+      "Field": "createdAt",
+      "Type": "timestamp",
+      "Null": "NO",
+      "Key": "",
+      "Default": "CURRENT_TIMESTAMP",
+      "Extra": ""
+    },
+    {
+      "Field": "updatedAt",
+      "Type": "timestamp",
+      "Null": "NO",
+      "Key": "",
+      "Default": "CURRENT_TIMESTAMP",
+      "Extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    },
+    {
+      "Field": "fontSize",
+      "Type": "int(11)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "12",
+      "Extra": ""
+    },
+    {
+      "Field": "defaultToSigningDate",
+      "Type": "tinyint(1)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "0",
+      "Extra": ""
+    },
+    {
+      "Field": "defaultChecked",
+      "Type": "tinyint(1)",
+      "Null": "NO",
+      "Key": "",
+      "Default": "0",
+      "Extra": ""
+    },
+    {
+      "Field": "demographicType",
+      "Type": "enum('none','patient_full_name','patient_first_name','patient_middle_name','patient_last_name','patient_middle_initial','patient_dob','patient_gender')",
+      "Null": "YES",
+      "Key": "",
+      "Default": "none",
+      "Extra": ""
+    },
+    {
+      "Field": "selectionMode",
+      "Type": "enum('single','multi')",
+      "Null": "YES",
+      "Key": "",
+      "Default": "single",
+      "Extra": ""
+    }
+  ],
+  "messages": [],
+  "stdout": "Field\tType\tNull\tKey\tDefault\tExtra\nid\tint(11)\tNO\tPRI\tNULL\tauto_increment\ndocumentId\tint(11)\tNO\t\tNULL\t\nfieldType\tenum('text','checkbox','radio','signature','date','initials','number','phone','ssn')\tNO\t\tNULL\t\nfieldName\tvarchar(100)\tNO\t\tNULL\t\nlabel\tvarchar(200)\tYES\t\tNULL\t\nplaceholder\tvarchar(200)\tYES\t\tNULL\t\ngroupName\tvarchar(100)\tYES\t\tNULL\t\npageNumber\tint(11)\tNO\t\t1\t\npositionX\tint(11)\tNO\t\tNULL\t\npositionY\tint(11)\tNO\t\tNULL\t\nwidth\tint(11)\tNO\t\tNULL\t\nheight\tint(11)\tNO\t\tNULL\t\nisRequired\ttinyint(1)\tNO\t\t0\t\ndefaultValue\ttext\tYES\t\tNULL\t\nvalidationPattern\tvarchar(255)\tYES\t\tNULL\t\nsortOrder\tint(11)\tNO\t\t0\t\ncreatedAt\ttimestamp\tNO\t\tCURRENT_TIMESTAMP\t\nupdatedAt\ttimestamp\tNO\t\tCURRENT_TIMESTAMP\tDEFAULT_GENERATED on update CURRENT_TIMESTAMP\nfontSize\tint(11)\tYES\t\t12\t\ndefaultToSigningDate\ttinyint(1)\tNO\t\t0\t\ndefaultChecked\ttinyint(1)\tNO\t\t0\t\ndemographicType\tenum('none','patient_full_name','patient_first_name','patient_middle_name','patient_last_name','patient_middle_initial','patient_dob','patient_gender')\tYES\t\tnone\t\nselectionMode\tenum('single','multi')\tYES\t\tsingle\t\n",
+  "stderr": "",
+  "execution_time_ms": 55
+}

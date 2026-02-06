@@ -1,0 +1,23 @@
+id,name,address,city,state,zipCode,isActive,createdAt,updatedAt
+1,Agoura Hills,5115 Clareton Dr UNIT 150,Agoura Hills,CA,91301,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+2,Arcadia,16 E Huntington Dr,Arcadia,CA,91006,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+3,Beverly Hills,8733 Beverly Blvd # 200,West Hollywood,CA,90048,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+4,Canyon Country,20655 Soledad Canyon Rd Suite 25,Canyon Country,CA,91351,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+5,Culver City,3831 Hughes Ave #602,Culver City,CA,90232,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+6,Downey,8021 4th Street Suite J,Downey,CA,90241,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+7,Glendale,1530 E Chevy Chase Dr Ste 202,Glendale,CA,91206,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+8,Hollywood,5255 Sunset Blvd,Los Angeles,CA,90027,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+9,La Canada,1021 Foothill Blvd,La Canada Flintridge,CA,91011,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+10,La Mirada,12675 La Mirada Blvd #200,La Mirada,CA,90638,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+11,Mission Hills,10200 Sepulveda Blvd #220,Mission Hills,CA,91345,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+12,Northridge,8628 Reseda Blvd,Northridge,CA,91324,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+13,Pasadena,504 S Sierra Madre Blvd,Pasadena,CA,91107,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+14,Pico Rivera,8337 Telegraph Rd #119,Pico Rivera,CA,90660,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+15,San Fernando,777 Truman St. Suite 105,San Fernando,CA,91340,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+16,Santa Monica,2221 Lincoln Blvd #200,Santa Monica,CA,90404,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+17,Tarzana,18372 Clark St #226,Tarzana,CA,91356,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+18,Torrance,3524 Torrance Blvd Suite 101,Torrance,CA,90503,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+19,Valencia,24330 McBean Pkwy,Valencia,CA,91355,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+20,Van Nuys,14426 Gilmore St Suite B,Van Nuys,CA,91401,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+21,West Hills,7345 Medical Center Dr #400,West Hills,CA,91307,1,2025-12-31 17:11:43,2025-12-31 17:11:43
+22,Whittier,13470 Telegraph Rd,Whittier,CA,90605,1,2025-12-31 17:11:43,2025-12-31 17:11:43

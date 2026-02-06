@@ -1,0 +1,3 @@
+id,name,description,isSystem,createdAt,updatedAt
+90123,Admin,"Full system access - can manage all settings, users, and documents",1,2026-01-03 01:41:31,2026-01-03 01:41:31
+90124,User,Basic access - can manage patients and send forms,1,2026-01-03 01:41:31,2026-01-03 01:41:31

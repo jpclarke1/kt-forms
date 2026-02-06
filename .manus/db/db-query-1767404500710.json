@@ -1,0 +1,35 @@
+{
+  "query": "SELECT id, name, isSystem FROM roles ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, isSystem FROM roles ORDER BY id;",
+  "rows": [
+    {
+      "id": "90121",
+      "name": "admin",
+      "isSystem": "0"
+    },
+    {
+      "id": "90122",
+      "name": "user",
+      "isSystem": "0"
+    },
+    {
+      "id": "90123",
+      "name": "Admin",
+      "isSystem": "1"
+    },
+    {
+      "id": "90124",
+      "name": "User",
+      "isSystem": "1"
+    },
+    {
+      "id": "90126",
+      "name": "Updated Role 1767404491998",
+      "isSystem": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tisSystem\n90121\tadmin\t0\n90122\tuser\t0\n90123\tAdmin\t1\n90124\tUser\t1\n90126\tUpdated Role 1767404491998\t0\n",
+  "stderr": "",
+  "execution_time_ms": 57
+}

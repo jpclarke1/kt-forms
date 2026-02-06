@@ -1,0 +1,35 @@
+{
+  "query": "SELECT id, name, category FROM visit_types WHERE category = 'sick_visit' OR name LIKE '%sick%' OR name LIKE '%Sick%' ORDER BY name",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name, category FROM visit_types WHERE category = 'sick_visit' OR name LIKE '%sick%' OR name LIKE '%Sick%' ORDER BY name",
+  "rows": [
+    {
+      "id": "90036",
+      "name": "ADULT SICK VISIT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90039",
+      "name": "NEW PATIENT SICK VISIT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90037",
+      "name": "SICK ESTABLISHED PATIENT",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90038",
+      "name": "SICK VIST",
+      "category": "sick_visit"
+    },
+    {
+      "id": "90041",
+      "name": "WALK IN SICK VISIT",
+      "category": "sick_visit"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcategory\n90036\tADULT SICK VISIT\tsick_visit\n90039\tNEW PATIENT SICK VISIT\tsick_visit\n90037\tSICK ESTABLISHED PATIENT\tsick_visit\n90038\tSICK VIST\tsick_visit\n90041\tWALK IN SICK VISIT\tsick_visit\n",
+  "stderr": "",
+  "execution_time_ms": 60
+}

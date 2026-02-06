@@ -1,0 +1,190 @@
+{
+  "query": "SELECT pfs.id, pfs.patientId, pfs.status, pfs.createdAt, pfs.completedAt, p.firstName, p.lastName \nFROM patient_form_sessions pfs \nJOIN patients p ON pfs.patientId = p.id \nORDER BY pfs.createdAt DESC \nLIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT pfs.id, pfs.patientId, pfs.status, pfs.createdAt, pfs.completedAt, p.firstName, p.lastName \nFROM patient_form_sessions pfs \nJOIN patients p ON pfs.patientId = p.id \nORDER BY pfs.createdAt DESC \nLIMIT 20;",
+  "rows": [
+    {
+      "id": "150009",
+      "patientId": "30001",
+      "status": "pending",
+      "createdAt": "2026-01-03 07:53:32",
+      "completedAt": "NULL",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST"
+    },
+    {
+      "id": "150008",
+      "patientId": "30002",
+      "status": "pending",
+      "createdAt": "2026-01-03 07:35:47",
+      "completedAt": "NULL",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST"
+    },
+    {
+      "id": "150007",
+      "patientId": "30002",
+      "status": "pending",
+      "createdAt": "2026-01-03 07:26:29",
+      "completedAt": "NULL",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST"
+    },
+    {
+      "id": "150006",
+      "patientId": "30002",
+      "status": "pending",
+      "createdAt": "2026-01-03 07:18:33",
+      "completedAt": "NULL",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST"
+    },
+    {
+      "id": "150005",
+      "patientId": "30002",
+      "status": "in_progress",
+      "createdAt": "2026-01-03 06:50:56",
+      "completedAt": "NULL",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST"
+    },
+    {
+      "id": "150004",
+      "patientId": "30001",
+      "status": "in_progress",
+      "createdAt": "2026-01-03 06:47:56",
+      "completedAt": "NULL",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST"
+    },
+    {
+      "id": "150003",
+      "patientId": "30001",
+      "status": "pending",
+      "createdAt": "2026-01-03 06:44:50",
+      "completedAt": "NULL",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST"
+    },
+    {
+      "id": "150002",
+      "patientId": "30001",
+      "status": "pending",
+      "createdAt": "2026-01-03 06:41:13",
+      "completedAt": "NULL",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST"
+    },
+    {
+      "id": "150001",
+      "patientId": "30001",
+      "status": "pending",
+      "createdAt": "2026-01-03 06:39:21",
+      "completedAt": "NULL",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST"
+    },
+    {
+      "id": "120001",
+      "patientId": "30001",
+      "status": "in_progress",
+      "createdAt": "2026-01-03 02:39:36",
+      "completedAt": "NULL",
+      "firstName": "Emma",
+      "lastName": "Rodriguez TEST TEST"
+    },
+    {
+      "id": "90004",
+      "patientId": "1",
+      "status": "completed",
+      "createdAt": "2026-01-02 14:50:22",
+      "completedAt": "2026-01-02 14:50:43",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "90003",
+      "patientId": "1",
+      "status": "pending",
+      "createdAt": "2026-01-02 14:35:41",
+      "completedAt": "NULL",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "90002",
+      "patientId": "1",
+      "status": "pending",
+      "createdAt": "2026-01-02 14:29:59",
+      "completedAt": "NULL",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "90001",
+      "patientId": "1",
+      "status": "in_progress",
+      "createdAt": "2026-01-02 14:16:14",
+      "completedAt": "NULL",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "60003",
+      "patientId": "1",
+      "status": "in_progress",
+      "createdAt": "2026-01-01 23:42:37",
+      "completedAt": "NULL",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "60002",
+      "patientId": "1",
+      "status": "completed",
+      "createdAt": "2026-01-01 23:14:04",
+      "completedAt": "2026-01-02 14:41:14",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "60001",
+      "patientId": "1",
+      "status": "pending",
+      "createdAt": "2026-01-01 23:13:36",
+      "completedAt": "NULL",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "30003",
+      "patientId": "1",
+      "status": "completed",
+      "createdAt": "2026-01-01 00:39:27",
+      "completedAt": "2026-01-01 00:40:24",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "30002",
+      "patientId": "1",
+      "status": "in_progress",
+      "createdAt": "2026-01-01 00:17:16",
+      "completedAt": "NULL",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    },
+    {
+      "id": "30001",
+      "patientId": "1",
+      "status": "in_progress",
+      "createdAt": "2026-01-01 00:16:57",
+      "completedAt": "NULL",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientId\tstatus\tcreatedAt\tcompletedAt\tfirstName\tlastName\n150009\t30001\tpending\t2026-01-03 07:53:32\tNULL\tEmma\tRodriguez TEST TEST\n150008\t30002\tpending\t2026-01-03 07:35:47\tNULL\tLiam\tJohnson TEST TEST\n150007\t30002\tpending\t2026-01-03 07:26:29\tNULL\tLiam\tJohnson TEST TEST\n150006\t30002\tpending\t2026-01-03 07:18:33\tNULL\tLiam\tJohnson TEST TEST\n150005\t30002\tin_progress\t2026-01-03 06:50:56\tNULL\tLiam\tJohnson TEST TEST\n150004\t30001\tin_progress\t2026-01-03 06:47:56\tNULL\tEmma\tRodriguez TEST TEST\n150003\t30001\tpending\t2026-01-03 06:44:50\tNULL\tEmma\tRodriguez TEST TEST\n150002\t30001\tpending\t2026-01-03 06:41:13\tNULL\tEmma\tRodriguez TEST TEST\n150001\t30001\tpending\t2026-01-03 06:39:21\tNULL\tEmma\tRodriguez TEST TEST\n120001\t30001\tin_progress\t2026-01-03 02:39:36\tNULL\tEmma\tRodriguez TEST TEST\n90004\t1\tcompleted\t2026-01-02 14:50:22\t2026-01-02 14:50:43\tJoshua\tClarke TEST TEST\n90003\t1\tpending\t2026-01-02 14:35:41\tNULL\tJoshua\tClarke TEST TEST\n90002\t1\tpending\t2026-01-02 14:29:59\tNULL\tJoshua\tClarke TEST TEST\n90001\t1\tin_progress\t2026-01-02 14:16:14\tNULL\tJoshua\tClarke TEST TEST\n60003\t1\tin_progress\t2026-01-01 23:42:37\tNULL\tJoshua\tClarke TEST TEST\n60002\t1\tcompleted\t2026-01-01 23:14:04\t2026-01-02 14:41:14\tJoshua\tClarke TEST TEST\n60001\t1\tpending\t2026-01-01 23:13:36\tNULL\tJoshua\tClarke TEST TEST\n30003\t1\tcompleted\t2026-01-01 00:39:27\t2026-01-01 00:40:24\tJoshua\tClarke TEST TEST\n30002\t1\tin_progress\t2026-01-01 00:17:16\tNULL\tJoshua\tClarke TEST TEST\n30001\t1\tin_progress\t2026-01-01 00:16:57\tNULL\tJoshua\tClarke TEST TEST\n",
+  "stderr": "",
+  "execution_time_ms": 57
+}

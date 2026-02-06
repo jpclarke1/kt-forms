@@ -1,0 +1,45 @@
+{
+  "query": "SELECT u.id, u.name, u.email, u.role, r.name as assigned_role FROM users u LEFT JOIN roles r ON u.roleId = r.id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT u.id, u.name, u.email, u.role, r.name as assigned_role FROM users u LEFT JOIN roles r ON u.roleId = r.id;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Joshua Clarke",
+      "email": "joshua.clarke@ktdoctor.com",
+      "role": "admin",
+      "assigned_role": "Admin"
+    },
+    {
+      "id": "390693",
+      "name": "Ishara Samod",
+      "email": "ishara.samod@ktdoctor.com",
+      "role": "user",
+      "assigned_role": "NULL"
+    },
+    {
+      "id": "390760",
+      "name": "ishara.samod",
+      "email": "ishara.samod@ktdoctor.com",
+      "role": "user",
+      "assigned_role": "NULL"
+    },
+    {
+      "id": "390768",
+      "name": "Test Admin",
+      "email": "testadmin@test.com",
+      "role": "user",
+      "assigned_role": "NULL"
+    },
+    {
+      "id": "390769",
+      "name": "Test User",
+      "email": "testuser@test.com",
+      "role": "user",
+      "assigned_role": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\temail\trole\tassigned_role\n1\tJoshua Clarke\tjoshua.clarke@ktdoctor.com\tadmin\tAdmin\n390693\tIshara Samod\tishara.samod@ktdoctor.com\tuser\tNULL\n390760\tishara.samod\tishara.samod@ktdoctor.com\tuser\tNULL\n390768\tTest Admin\ttestadmin@test.com\tuser\tNULL\n390769\tTest User\ttestuser@test.com\tuser\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 57
+}

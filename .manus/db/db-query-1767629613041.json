@@ -1,0 +1,55 @@
+{
+  "query": "SELECT pfs.id as sessionId, pfs.accessToken, pfs.status, pfs.createdAt, \n       a.appointmentDate, a.visitType,\n       GROUP_CONCAT(CONCAT(dg.name, ' (isConsent:', dg.isConsent, ')') SEPARATOR ', ') as documentGroups\nFROM patient_form_sessions pfs\nLEFT JOIN appointments a ON pfs.appointmentId = a.id\nLEFT JOIN session_document_groups sdg ON sdg.sessionId = pfs.id\nLEFT JOIN document_groups dg ON sdg.documentGroupId = dg.id\nWHERE pfs.patientId = 1\nGROUP BY pfs.id, pfs.accessToken, pfs.status, pfs.createdAt, a.appointmentDate, a.visitType\nORDER BY pfs.createdAt DESC\nLIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT pfs.id as sessionId, pfs.accessToken, pfs.status, pfs.createdAt, \n       a.appointmentDate, a.visitType,\n       GROUP_CONCAT(CONCAT(dg.name, ' (isConsent:', dg.isConsent, ')') SEPARATOR ', ') as documentGroups\nFROM patient_form_sessions pfs\nLEFT JOIN appointments a ON pfs.appointmentId = a.id\nLEFT JOIN session_document_groups sdg ON sdg.sessionId = pfs.id\nLEFT JOIN document_groups dg ON sdg.documentGroupId = dg.id\nWHERE pfs.patientId = 1\nGROUP BY pfs.id, pfs.accessToken, pfs.status, pfs.createdAt, a.appointmentDate, a.visitType\nORDER BY pfs.createdAt DESC\nLIMIT 5;",
+  "rows": [
+    {
+      "sessionId": "270002",
+      "accessToken": "4c522c74e4644d2cb2338bd627ae75950ff0b2e1bc5c4359a005963e2dc28e65",
+      "status": "in_progress",
+      "createdAt": "2026-01-05 16:02:33",
+      "appointmentDate": "2026-01-06 20:00:00",
+      "visitType": "sick_visit",
+      "documentGroups": "NULL"
+    },
+    {
+      "sessionId": "210003",
+      "accessToken": "355a93b09aba415581925cbc8d36be7ecf01bdf396c64b6c94fd80993a3fc1de",
+      "status": "in_progress",
+      "createdAt": "2026-01-04 17:51:23",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroups": "Shot Visit (isConsent:0)"
+    },
+    {
+      "sessionId": "210002",
+      "accessToken": "324195f380f347a1803f072b91fa36effb65745c90554412a0478a54cd8dbe0d",
+      "status": "pending",
+      "createdAt": "2026-01-04 17:48:33",
+      "appointmentDate": "NULL",
+      "visitType": "NULL",
+      "documentGroups": "Shot Visit (isConsent:0)"
+    },
+    {
+      "sessionId": "180003",
+      "accessToken": "5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9",
+      "status": "in_progress",
+      "createdAt": "2026-01-04 06:42:49",
+      "appointmentDate": "2026-01-07 20:00:00",
+      "visitType": "shot_visit",
+      "documentGroups": "Adult Consents (isConsent:1)"
+    },
+    {
+      "sessionId": "180002",
+      "accessToken": "47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802",
+      "status": "completed",
+      "createdAt": "2026-01-04 03:14:37",
+      "appointmentDate": "2026-01-05 08:00:00",
+      "visitType": "shot_visit",
+      "documentGroups": "Adult Consents (isConsent:1)"
+    }
+  ],
+  "messages": [],
+  "stdout": "sessionId\taccessToken\tstatus\tcreatedAt\tappointmentDate\tvisitType\tdocumentGroups\n270002\t4c522c74e4644d2cb2338bd627ae75950ff0b2e1bc5c4359a005963e2dc28e65\tin_progress\t2026-01-05 16:02:33\t2026-01-06 20:00:00\tsick_visit\tNULL\n210003\t355a93b09aba415581925cbc8d36be7ecf01bdf396c64b6c94fd80993a3fc1de\tin_progress\t2026-01-04 17:51:23\tNULL\tNULL\tShot Visit (isConsent:0)\n210002\t324195f380f347a1803f072b91fa36effb65745c90554412a0478a54cd8dbe0d\tpending\t2026-01-04 17:48:33\tNULL\tNULL\tShot Visit (isConsent:0)\n180003\t5edc79f56d0d4e97aeffaa05ab372781fa426915e91e419d9db5f0ddbf83f8b9\tin_progress\t2026-01-04 06:42:49\t2026-01-07 20:00:00\tshot_visit\tAdult Consents (isConsent:1)\n180002\t47a578f8ec1a430d88f314f0a2e976001132a18ac065424fa104a3198868e802\tcompleted\t2026-01-04 03:14:37\t2026-01-05 08:00:00\tshot_visit\tAdult Consents (isConsent:1)\n",
+  "stderr": "",
+  "execution_time_ms": 61
+}

@@ -1,0 +1,80 @@
+{
+  "query": "SELECT * FROM users LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT * FROM users LIMIT 5;",
+  "rows": [
+    {
+      "id": "1",
+      "openId": "FCKzxP8J9so2FnNHM8ck3g",
+      "name": "Joshua Clarke",
+      "email": "joshua.clarke@ktdoctor.com",
+      "loginMethod": "google",
+      "role": "admin",
+      "createdAt": "2025-12-31 16:53:46",
+      "updatedAt": "2026-01-02 20:40:32",
+      "lastSignedIn": "2026-01-02 20:40:33",
+      "roleId": "NULL",
+      "isActive": "1",
+      "passwordHash": "$2b$12$gY0vX3x47Xd2iJQ0SlItxeKD3P96CTZwl9kKlJ6FMMWkIiHD8s66y"
+    },
+    {
+      "id": "390693",
+      "openId": "local_08cfb81cbb5e97edec1159f6bd09fc13",
+      "name": "Ishara Samod",
+      "email": "ishara.samod@ktdoctor.com",
+      "loginMethod": "password",
+      "role": "user",
+      "createdAt": "2026-01-02 19:40:45",
+      "updatedAt": "2026-01-02 20:02:12",
+      "lastSignedIn": "2026-01-02 20:00:52",
+      "roleId": "1",
+      "isActive": "1",
+      "passwordHash": "$2b$12$h0./HcHV.4BttYl.BKZ5beL0h6l3huVmFYG3xEDhvxC6RvEudot7u"
+    },
+    {
+      "id": "390760",
+      "openId": "ZFwGjjeaTUp6gpzMEYdDWJ",
+      "name": "ishara.samod",
+      "email": "ishara.samod@ktdoctor.com",
+      "loginMethod": "email",
+      "role": "user",
+      "createdAt": "2026-01-02 19:55:04",
+      "updatedAt": "2026-01-02 20:02:56",
+      "lastSignedIn": "2026-01-02 20:02:57",
+      "roleId": "1",
+      "isActive": "1",
+      "passwordHash": "NULL"
+    },
+    {
+      "id": "390768",
+      "openId": "test-admin-1767383779808",
+      "name": "Test Admin",
+      "email": "testadmin@test.com",
+      "loginMethod": "NULL",
+      "role": "user",
+      "createdAt": "2026-01-02 19:56:19",
+      "updatedAt": "2026-01-02 20:30:37",
+      "lastSignedIn": "2026-01-02 20:30:38",
+      "roleId": "1",
+      "isActive": "1",
+      "passwordHash": "NULL"
+    },
+    {
+      "id": "390769",
+      "openId": "test-user-1767383779808",
+      "name": "Test User",
+      "email": "testuser@test.com",
+      "loginMethod": "NULL",
+      "role": "user",
+      "createdAt": "2026-01-02 19:56:19",
+      "updatedAt": "2026-01-02 19:56:19",
+      "lastSignedIn": "2026-01-02 19:56:20",
+      "roleId": "2",
+      "isActive": "1",
+      "passwordHash": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\topenId\tname\temail\tloginMethod\trole\tcreatedAt\tupdatedAt\tlastSignedIn\troleId\tisActive\tpasswordHash\n1\tFCKzxP8J9so2FnNHM8ck3g\tJoshua Clarke\tjoshua.clarke@ktdoctor.com\tgoogle\tadmin\t2025-12-31 16:53:46\t2026-01-02 20:40:32\t2026-01-02 20:40:33\tNULL\t1\t$2b$12$gY0vX3x47Xd2iJQ0SlItxeKD3P96CTZwl9kKlJ6FMMWkIiHD8s66y\n390693\tlocal_08cfb81cbb5e97edec1159f6bd09fc13\tIshara Samod\tishara.samod@ktdoctor.com\tpassword\tuser\t2026-01-02 19:40:45\t2026-01-02 20:02:12\t2026-01-02 20:00:52\t1\t1\t$2b$12$h0./HcHV.4BttYl.BKZ5beL0h6l3huVmFYG3xEDhvxC6RvEudot7u\n390760\tZFwGjjeaTUp6gpzMEYdDWJ\tishara.samod\tishara.samod@ktdoctor.com\temail\tuser\t2026-01-02 19:55:04\t2026-01-02 20:02:56\t2026-01-02 20:02:57\t1\t1\tNULL\n390768\ttest-admin-1767383779808\tTest Admin\ttestadmin@test.com\tNULL\tuser\t2026-01-02 19:56:19\t2026-01-02 20:30:37\t2026-01-02 20:30:38\t1\t1\tNULL\n390769\ttest-user-1767383779808\tTest User\ttestuser@test.com\tNULL\tuser\t2026-01-02 19:56:19\t2026-01-02 19:56:19\t2026-01-02 19:56:20\t2\t1\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 62
+}

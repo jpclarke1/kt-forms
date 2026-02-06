@@ -1,0 +1,65 @@
+{
+  "query": "SELECT a.id, a.patientId, p.firstName, p.lastName, a.appointmentDate, a.appointmentTime, a.visitCode, a.status, a.formSessionId \nFROM appointments a \nJOIN patients p ON a.patientId = p.id \nORDER BY a.appointmentDate DESC \nLIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT a.id, a.patientId, p.firstName, p.lastName, a.appointmentDate, a.appointmentTime, a.visitCode, a.status, a.formSessionId \nFROM appointments a \nJOIN patients p ON a.patientId = p.id \nORDER BY a.appointmentDate DESC \nLIMIT 20;",
+  "rows": [
+    {
+      "id": "60004",
+      "patientId": "30002",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST",
+      "appointmentDate": "2026-01-20 00:00:00",
+      "appointmentTime": "NULL",
+      "visitCode": "APT-1767425125865",
+      "status": "scheduled",
+      "formSessionId": "150007"
+    },
+    {
+      "id": "60007",
+      "patientId": "30002",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST",
+      "appointmentDate": "2026-01-14 19:00:00",
+      "appointmentTime": "NULL",
+      "visitCode": "APT-1767425747622",
+      "status": "scheduled",
+      "formSessionId": "150008"
+    },
+    {
+      "id": "60001",
+      "patientId": "30002",
+      "firstName": "Liam",
+      "lastName": "Johnson TEST TEST",
+      "appointmentDate": "2026-01-10 00:00:00",
+      "appointmentTime": "NULL",
+      "visitCode": "APT-1767424240423",
+      "status": "scheduled",
+      "formSessionId": "150006"
+    },
+    {
+      "id": "30001",
+      "patientId": "1",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST",
+      "appointmentDate": "2025-12-31 17:00:00",
+      "appointmentTime": "NULL",
+      "visitCode": "15M Visit",
+      "status": "scheduled",
+      "formSessionId": "NULL"
+    },
+    {
+      "id": "1",
+      "patientId": "1",
+      "firstName": "Joshua",
+      "lastName": "Clarke TEST TEST",
+      "appointmentDate": "2025-12-31 17:00:00",
+      "appointmentTime": "NULL",
+      "visitCode": "12 Month Visit",
+      "status": "scheduled",
+      "formSessionId": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientId\tfirstName\tlastName\tappointmentDate\tappointmentTime\tvisitCode\tstatus\tformSessionId\n60004\t30002\tLiam\tJohnson TEST TEST\t2026-01-20 00:00:00\tNULL\tAPT-1767425125865\tscheduled\t150007\n60007\t30002\tLiam\tJohnson TEST TEST\t2026-01-14 19:00:00\tNULL\tAPT-1767425747622\tscheduled\t150008\n60001\t30002\tLiam\tJohnson TEST TEST\t2026-01-10 00:00:00\tNULL\tAPT-1767424240423\tscheduled\t150006\n30001\t1\tJoshua\tClarke TEST TEST\t2025-12-31 17:00:00\tNULL\t15M Visit\tscheduled\tNULL\n1\t1\tJoshua\tClarke TEST TEST\t2025-12-31 17:00:00\tNULL\t12 Month Visit\tscheduled\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 98
+}

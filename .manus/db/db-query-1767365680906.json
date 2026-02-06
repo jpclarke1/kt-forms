@@ -1,0 +1,80 @@
+{
+  "query": "SELECT id, patientId, status, completedAt, createdAt FROM patient_form_sessions ORDER BY createdAt DESC LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, patientId, status, completedAt, createdAt FROM patient_form_sessions ORDER BY createdAt DESC LIMIT 10;",
+  "rows": [
+    {
+      "id": "90004",
+      "patientId": "1",
+      "status": "completed",
+      "completedAt": "2026-01-02 14:50:43",
+      "createdAt": "2026-01-02 14:50:22"
+    },
+    {
+      "id": "90003",
+      "patientId": "1",
+      "status": "pending",
+      "completedAt": "NULL",
+      "createdAt": "2026-01-02 14:35:41"
+    },
+    {
+      "id": "90002",
+      "patientId": "1",
+      "status": "pending",
+      "completedAt": "NULL",
+      "createdAt": "2026-01-02 14:29:59"
+    },
+    {
+      "id": "90001",
+      "patientId": "1",
+      "status": "in_progress",
+      "completedAt": "NULL",
+      "createdAt": "2026-01-02 14:16:14"
+    },
+    {
+      "id": "60003",
+      "patientId": "1",
+      "status": "in_progress",
+      "completedAt": "NULL",
+      "createdAt": "2026-01-01 23:42:37"
+    },
+    {
+      "id": "60002",
+      "patientId": "1",
+      "status": "completed",
+      "completedAt": "2026-01-02 14:41:14",
+      "createdAt": "2026-01-01 23:14:04"
+    },
+    {
+      "id": "60001",
+      "patientId": "1",
+      "status": "pending",
+      "completedAt": "NULL",
+      "createdAt": "2026-01-01 23:13:36"
+    },
+    {
+      "id": "30003",
+      "patientId": "1",
+      "status": "completed",
+      "completedAt": "2026-01-01 00:40:24",
+      "createdAt": "2026-01-01 00:39:27"
+    },
+    {
+      "id": "30002",
+      "patientId": "1",
+      "status": "in_progress",
+      "completedAt": "NULL",
+      "createdAt": "2026-01-01 00:17:16"
+    },
+    {
+      "id": "30001",
+      "patientId": "1",
+      "status": "in_progress",
+      "completedAt": "NULL",
+      "createdAt": "2026-01-01 00:16:57"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientId\tstatus\tcompletedAt\tcreatedAt\n90004\t1\tcompleted\t2026-01-02 14:50:43\t2026-01-02 14:50:22\n90003\t1\tpending\tNULL\t2026-01-02 14:35:41\n90002\t1\tpending\tNULL\t2026-01-02 14:29:59\n90001\t1\tin_progress\tNULL\t2026-01-02 14:16:14\n60003\t1\tin_progress\tNULL\t2026-01-01 23:42:37\n60002\t1\tcompleted\t2026-01-02 14:41:14\t2026-01-01 23:14:04\n60001\t1\tpending\tNULL\t2026-01-01 23:13:36\n30003\t1\tcompleted\t2026-01-01 00:40:24\t2026-01-01 00:39:27\n30002\t1\tin_progress\tNULL\t2026-01-01 00:17:16\n30001\t1\tin_progress\tNULL\t2026-01-01 00:16:57\n",
+  "stderr": "",
+  "execution_time_ms": 54
+}

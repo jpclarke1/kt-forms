@@ -1,0 +1,50 @@
+{
+  "query": "SELECT id, patientId, documentGroupId, status, LEFT(accessToken, 30) as token_prefix, expiresAt FROM patient_form_sessions ORDER BY id DESC LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, patientId, documentGroupId, status, LEFT(accessToken, 30) as token_prefix, expiresAt FROM patient_form_sessions ORDER BY id DESC LIMIT 5;",
+  "rows": [
+    {
+      "id": "150002",
+      "patientId": "30001",
+      "documentGroupId": "1",
+      "status": "pending",
+      "token_prefix": "d83a68ab0fb573d41e9954fbc6963b",
+      "expiresAt": "2026-01-10 06:41:14"
+    },
+    {
+      "id": "150001",
+      "patientId": "30001",
+      "documentGroupId": "1",
+      "status": "pending",
+      "token_prefix": "b505837cada75cde2311a051bc1313",
+      "expiresAt": "2026-01-10 06:39:22"
+    },
+    {
+      "id": "120001",
+      "patientId": "30001",
+      "documentGroupId": "1",
+      "status": "in_progress",
+      "token_prefix": "f7bd0615a18bda17bc0f514f7016cf",
+      "expiresAt": "2026-01-10 02:39:36"
+    },
+    {
+      "id": "90004",
+      "patientId": "1",
+      "documentGroupId": "8",
+      "status": "completed",
+      "token_prefix": "41ba11eca1d7ebd25eed8c0cefe585",
+      "expiresAt": "2026-01-09 14:50:22"
+    },
+    {
+      "id": "90003",
+      "patientId": "1",
+      "documentGroupId": "1",
+      "status": "pending",
+      "token_prefix": "d2444e6f6c25f3ff12a95fdb6b2232",
+      "expiresAt": "2026-01-09 14:35:42"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tpatientId\tdocumentGroupId\tstatus\ttoken_prefix\texpiresAt\n150002\t30001\t1\tpending\td83a68ab0fb573d41e9954fbc6963b\t2026-01-10 06:41:14\n150001\t30001\t1\tpending\tb505837cada75cde2311a051bc1313\t2026-01-10 06:39:22\n120001\t30001\t1\tin_progress\tf7bd0615a18bda17bc0f514f7016cf\t2026-01-10 02:39:36\n90004\t1\t8\tcompleted\t41ba11eca1d7ebd25eed8c0cefe585\t2026-01-09 14:50:22\n90003\t1\t1\tpending\td2444e6f6c25f3ff12a95fdb6b2232\t2026-01-09 14:35:42\n",
+  "stderr": "",
+  "execution_time_ms": 56
+}

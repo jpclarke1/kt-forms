@@ -1,0 +1,210 @@
+{
+  "query": "SELECT \n  pfs.id as session_id,\n  pfs.appointmentId,\n  pfs.status as session_status,\n  pfs.createdAt,\n  dg.name as document_group_name,\n  dg.isConsent,\n  a.visitType as appointment_visit_type,\n  a.appointmentDate\nFROM patient_form_sessions pfs\nLEFT JOIN document_groups dg ON pfs.documentGroupId = dg.id\nLEFT JOIN appointments a ON pfs.appointmentId = a.id\nWHERE pfs.patientId IN (SELECT id FROM patients LIMIT 5)\nORDER BY pfs.createdAt DESC\nLIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT \n  pfs.id as session_id,\n  pfs.appointmentId,\n  pfs.status as session_status,\n  pfs.createdAt,\n  dg.name as document_group_name,\n  dg.isConsent,\n  a.visitType as appointment_visit_type,\n  a.appointmentDate\nFROM patient_form_sessions pfs\nLEFT JOIN document_groups dg ON pfs.documentGroupId = dg.id\nLEFT JOIN appointments a ON pfs.appointmentId = a.id\nWHERE pfs.patientId IN (SELECT id FROM patients LIMIT 5)\nORDER BY pfs.createdAt DESC\nLIMIT 20;",
+  "rows": [
+    {
+      "session_id": "270001",
+      "appointmentId": "180001",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-05 15:34:06",
+      "document_group_name": "Adult Consents",
+      "isConsent": "1",
+      "appointment_visit_type": "sick_visit",
+      "appointmentDate": "2026-01-06 20:00:00"
+    },
+    {
+      "session_id": "210004",
+      "appointmentId": "NULL",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-04 17:57:40",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "210003",
+      "appointmentId": "NULL",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-04 17:51:23",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "210002",
+      "appointmentId": "NULL",
+      "session_status": "pending",
+      "createdAt": "2026-01-04 17:48:33",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "210001",
+      "appointmentId": "NULL",
+      "session_status": "pending",
+      "createdAt": "2026-01-04 17:18:21",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "180003",
+      "appointmentId": "90008",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-04 06:42:49",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0",
+      "appointment_visit_type": "shot_visit",
+      "appointmentDate": "2026-01-07 20:00:00"
+    },
+    {
+      "session_id": "180002",
+      "appointmentId": "90007",
+      "session_status": "completed",
+      "createdAt": "2026-01-04 03:14:37",
+      "document_group_name": "Shot Visit",
+      "isConsent": "0",
+      "appointment_visit_type": "shot_visit",
+      "appointmentDate": "2026-01-05 08:00:00"
+    },
+    {
+      "session_id": "180001",
+      "appointmentId": "90006",
+      "session_status": "pending",
+      "createdAt": "2026-01-04 02:40:23",
+      "document_group_name": "test",
+      "isConsent": "0",
+      "appointment_visit_type": "well_visit",
+      "appointmentDate": "2026-01-15 00:00:00"
+    },
+    {
+      "session_id": "150009",
+      "appointmentId": "NULL",
+      "session_status": "pending",
+      "createdAt": "2026-01-03 07:53:32",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "150008",
+      "appointmentId": "60007",
+      "session_status": "pending",
+      "createdAt": "2026-01-03 07:35:47",
+      "document_group_name": "NULL",
+      "isConsent": "NULL",
+      "appointment_visit_type": "well_visit",
+      "appointmentDate": "2026-01-14 19:00:00"
+    },
+    {
+      "session_id": "150007",
+      "appointmentId": "60004",
+      "session_status": "pending",
+      "createdAt": "2026-01-03 07:26:29",
+      "document_group_name": "NULL",
+      "isConsent": "NULL",
+      "appointment_visit_type": "well_visit",
+      "appointmentDate": "2026-01-20 00:00:00"
+    },
+    {
+      "session_id": "150006",
+      "appointmentId": "60001",
+      "session_status": "pending",
+      "createdAt": "2026-01-03 07:18:33",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "well_visit",
+      "appointmentDate": "2026-01-10 00:00:00"
+    },
+    {
+      "session_id": "150005",
+      "appointmentId": "NULL",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-03 06:50:56",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "150004",
+      "appointmentId": "NULL",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-03 06:47:56",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "150003",
+      "appointmentId": "NULL",
+      "session_status": "pending",
+      "createdAt": "2026-01-03 06:44:50",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "150002",
+      "appointmentId": "NULL",
+      "session_status": "pending",
+      "createdAt": "2026-01-03 06:41:13",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "150001",
+      "appointmentId": "NULL",
+      "session_status": "pending",
+      "createdAt": "2026-01-03 06:39:21",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "120001",
+      "appointmentId": "NULL",
+      "session_status": "in_progress",
+      "createdAt": "2026-01-03 02:39:36",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "90004",
+      "appointmentId": "NULL",
+      "session_status": "completed",
+      "createdAt": "2026-01-02 14:50:22",
+      "document_group_name": "test",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    },
+    {
+      "session_id": "90003",
+      "appointmentId": "NULL",
+      "session_status": "pending",
+      "createdAt": "2026-01-02 14:35:41",
+      "document_group_name": "Updated Test Document Group",
+      "isConsent": "0",
+      "appointment_visit_type": "NULL",
+      "appointmentDate": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "session_id\tappointmentId\tsession_status\tcreatedAt\tdocument_group_name\tisConsent\tappointment_visit_type\tappointmentDate\n270001\t180001\tin_progress\t2026-01-05 15:34:06\tAdult Consents\t1\tsick_visit\t2026-01-06 20:00:00\n210004\tNULL\tin_progress\t2026-01-04 17:57:40\tShot Visit\t0\tNULL\tNULL\n210003\tNULL\tin_progress\t2026-01-04 17:51:23\tShot Visit\t0\tNULL\tNULL\n210002\tNULL\tpending\t2026-01-04 17:48:33\tShot Visit\t0\tNULL\tNULL\n210001\tNULL\tpending\t2026-01-04 17:18:21\tUpdated Test Document Group\t0\tNULL\tNULL\n180003\t90008\tin_progress\t2026-01-04 06:42:49\tShot Visit\t0\tshot_visit\t2026-01-07 20:00:00\n180002\t90007\tcompleted\t2026-01-04 03:14:37\tShot Visit\t0\tshot_visit\t2026-01-05 08:00:00\n180001\t90006\tpending\t2026-01-04 02:40:23\ttest\t0\twell_visit\t2026-01-15 00:00:00\n150009\tNULL\tpending\t2026-01-03 07:53:32\tUpdated Test Document Group\t0\tNULL\tNULL\n150008\t60007\tpending\t2026-01-03 07:35:47\tNULL\tNULL\twell_visit\t2026-01-14 19:00:00\n150007\t60004\tpending\t2026-01-03 07:26:29\tNULL\tNULL\twell_visit\t2026-01-20 00:00:00\n150006\t60001\tpending\t2026-01-03 07:18:33\tUpdated Test Document Group\t0\twell_visit\t2026-01-10 00:00:00\n150005\tNULL\tin_progress\t2026-01-03 06:50:56\tUpdated Test Document Group\t0\tNULL\tNULL\n150004\tNULL\tin_progress\t2026-01-03 06:47:56\tUpdated Test Document Group\t0\tNULL\tNULL\n150003\tNULL\tpending\t2026-01-03 06:44:50\tUpdated Test Document Group\t0\tNULL\tNULL\n150002\tNULL\tpending\t2026-01-03 06:41:13\tUpdated Test Document Group\t0\tNULL\tNULL\n150001\tNULL\tpending\t2026-01-03 06:39:21\tUpdated Test Document Group\t0\tNULL\tNULL\n120001\tNULL\tin_progress\t2026-01-03 02:39:36\tUpdated Test Document Group\t0\tNULL\tNULL\n90004\tNULL\tcompleted\t2026-01-02 14:50:22\ttest\t0\tNULL\tNULL\n90003\tNULL\tpending\t2026-01-02 14:35:41\tUpdated Test Document Group\t0\tNULL\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 616
+}

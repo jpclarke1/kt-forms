@@ -1,0 +1,18 @@
+{
+  "query": "SELECT id, name FROM roles WHERE isSystem = true ORDER BY name;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute SELECT id, name FROM roles WHERE isSystem = true ORDER BY name;",
+  "rows": [
+    {
+      "id": "90123",
+      "name": "Admin"
+    },
+    {
+      "id": "90124",
+      "name": "User"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\n90123\tAdmin\n90124\tUser\n",
+  "stderr": "",
+  "execution_time_ms": 64
+}

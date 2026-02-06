@@ -1,0 +1,8 @@
+{
+  "query": "INSERT INTO patient_form_sessions (token, patient_id, document_group_id, status, created_at, expires_at) VALUES ('16efb8247513d149897c0d108ed5546c68733d07c17d08946d735b7f9414cbad', 1, 1, 'pending', NOW(), DATE_ADD(NOW(), INTERVAL 7 DAY));",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2asVznDGAzDSxbk.root --database cZo8as8SL4JmX96o7oqmvf --execute INSERT INTO patient_form_sessions (token, patient_id, document_group_id, status, created_at, expires_at) VALUES ('16efb8247513d149897c0d108ed5546c68733d07c17d08946d735b7f9414cbad', 1, 1, 'pending', NOW(), DATE_ADD(NOW(), INTERVAL 7 DAY));",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'token' in 'field list'"
+  ]
+}
